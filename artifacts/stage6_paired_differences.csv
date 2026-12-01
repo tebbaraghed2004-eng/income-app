@@ -1,0 +1,10 @@
+model,scenario vs Baseline,dMAE,dMAE low,dMAE high,dRMSE,dRMSE low,dRMSE high,dR2,dR2 low,dR2 high,verdict (R2)
+Ridge,AI-2 IsolationForest removal,53.0,49.0,57.0,1.0,-3.0,5.0,-0.0,-0.0001,0.0001,no detectable difference
+Ridge,AI-3 category clusters,-413.0,-478.0,-355.0,-345.0,-448.0,-248.0,0.0057,0.0042,0.0073,detectable but negligible gain
+Ridge,AI-combined,-362.0,-428.0,-303.0,-345.0,-448.0,-246.0,0.0057,0.0042,0.0073,detectable but negligible gain
+HistGB,AI-2 IsolationForest removal,-121.0,-180.0,-54.0,-185.0,-335.0,-13.0,0.0029,0.0002,0.0051,detectable but negligible gain
+HistGB,AI-3 category clusters,100.0,40.0,167.0,-56.0,-196.0,85.0,0.0009,-0.0013,0.003,no detectable difference
+HistGB,AI-combined,38.0,-31.0,103.0,-46.0,-229.0,132.0,0.0007,-0.002,0.0036,no detectable difference
+RandomForest,AI-2 IsolationForest removal,-36.0,-95.0,19.0,-9.0,-141.0,126.0,0.0001,-0.002,0.0022,no detectable difference
+RandomForest,AI-3 category clusters,-107.0,-173.0,-47.0,44.0,-106.0,193.0,-0.0007,-0.003,0.0017,no detectable difference
+RandomForest,AI-combined,-85.0,-153.0,-21.0,-9.0,-154.0,145.0,0.0001,-0.0023,0.0024,no detectable difference

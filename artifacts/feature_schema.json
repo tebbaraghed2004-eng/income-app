@@ -1,0 +1,6229 @@
+{
+ "columns": {
+  "DIVISION": {
+   "type": "numeric",
+   "min": 9.0,
+   "q01": 9.0,
+   "median": 9.0,
+   "q99": 9.0,
+   "max": 9.0,
+   "missing_share": 0.0,
+   "structural": false
+  },
+  "SPORDER": {
+   "type": "numeric",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 2.0,
+   "q99": 7.0,
+   "max": 20.0,
+   "missing_share": 0.0,
+   "structural": false
+  },
+  "REGION": {
+   "type": "numeric",
+   "min": 4.0,
+   "q01": 4.0,
+   "median": 4.0,
+   "q99": 4.0,
+   "max": 4.0,
+   "missing_share": 0.0,
+   "structural": false
+  },
+  "ST": {
+   "type": "numeric",
+   "min": 6.0,
+   "q01": 6.0,
+   "median": 6.0,
+   "q99": 6.0,
+   "max": 6.0,
+   "missing_share": 0.0,
+   "structural": false
+  },
+  "AGEP": {
+   "type": "numeric",
+   "min": 15.0,
+   "q01": 15.0,
+   "median": 47.0,
+   "q99": 90.0,
+   "max": 94.0,
+   "missing_share": 0.0,
+   "structural": false
+  },
+  "CITWP": {
+   "type": "numeric",
+   "min": 1947.0,
+   "q01": 1959.0,
+   "median": 2001.0,
+   "q99": 2022.0,
+   "max": 2022.0,
+   "missing_share": 0.8187,
+   "structural": true
+  },
+  "JWMNP": {
+   "type": "numeric",
+   "min": 1.0,
+   "q01": 2.0,
+   "median": 20.0,
+   "q99": 141.0,
+   "max": 141.0,
+   "missing_share": 0.5572,
+   "structural": true
+  },
+  "JWRIP": {
+   "type": "numeric",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 1.0,
+   "q99": 4.0,
+   "max": 10.0,
+   "missing_share": 0.6003,
+   "structural": true
+  },
+  "MARHYP": {
+   "type": "numeric",
+   "min": 1943.0,
+   "q01": 1954.0,
+   "median": 1998.0,
+   "q99": 2022.0,
+   "max": 2022.0,
+   "missing_share": 0.3592,
+   "structural": true
+  },
+  "WKHP": {
+   "type": "numeric",
+   "min": 1.0,
+   "q01": 4.0,
+   "median": 40.0,
+   "q99": 78.0,
+   "max": 99.0,
+   "missing_share": 0.3917,
+   "structural": true
+  },
+  "WKWN": {
+   "type": "numeric",
+   "min": 1.0,
+   "q01": 2.0,
+   "median": 52.0,
+   "q99": 52.0,
+   "max": 52.0,
+   "missing_share": 0.3917,
+   "structural": true
+  },
+  "YOEP": {
+   "type": "numeric",
+   "min": 1934.0,
+   "q01": 1954.0,
+   "median": 1995.0,
+   "q99": 2022.0,
+   "max": 2022.0,
+   "missing_share": 0.6779,
+   "structural": true
+  },
+  "JWAP": {
+   "type": "numeric",
+   "min": 1.0,
+   "q01": 26.0,
+   "median": 94.0,
+   "q99": 259.0,
+   "max": 285.0,
+   "missing_share": 0.5572,
+   "structural": false
+  },
+  "JWDP": {
+   "type": "numeric",
+   "min": 1.0,
+   "q01": 5.0,
+   "median": 49.0,
+   "q99": 140.0,
+   "max": 150.0,
+   "missing_share": 0.5572,
+   "structural": true
+  },
+  "RACNUM": {
+   "type": "numeric",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 1.0,
+   "q99": 2.0,
+   "max": 6.0,
+   "missing_share": 0.0,
+   "structural": false
+  },
+  "SCHL": {
+   "type": "ordinal",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 19.0,
+   "q99": 24.0,
+   "max": 24.0,
+   "missing_share": 0.0,
+   "structural": false,
+   "values": [
+    {
+     "code": "1",
+     "label": "No schooling completed"
+    },
+    {
+     "code": "2",
+     "label": "Nursery school, preschool"
+    },
+    {
+     "code": "3",
+     "label": "Kindergarten"
+    },
+    {
+     "code": "4",
+     "label": "Grade 1"
+    },
+    {
+     "code": "5",
+     "label": "Grade 2"
+    },
+    {
+     "code": "6",
+     "label": "Grade 3"
+    },
+    {
+     "code": "7",
+     "label": "Grade 4"
+    },
+    {
+     "code": "8",
+     "label": "Grade 5"
+    },
+    {
+     "code": "9",
+     "label": "Grade 6"
+    },
+    {
+     "code": "10",
+     "label": "Grade 7"
+    },
+    {
+     "code": "11",
+     "label": "Grade 8"
+    },
+    {
+     "code": "12",
+     "label": "Grade 9"
+    },
+    {
+     "code": "13",
+     "label": "Grade 10"
+    },
+    {
+     "code": "14",
+     "label": "Grade 11"
+    },
+    {
+     "code": "15",
+     "label": "12th grade - no diploma"
+    },
+    {
+     "code": "16",
+     "label": "Regular high school diploma"
+    },
+    {
+     "code": "17",
+     "label": "GED or alternative credential"
+    },
+    {
+     "code": "18",
+     "label": "Some college, but less than 1 year"
+    },
+    {
+     "code": "19",
+     "label": "1 or more years of college credit, no degree"
+    },
+    {
+     "code": "20",
+     "label": "Associate's degree"
+    },
+    {
+     "code": "21",
+     "label": "Bachelor's degree"
+    },
+    {
+     "code": "22",
+     "label": "Master's degree"
+    },
+    {
+     "code": "23",
+     "label": "Professional degree beyond a bachelor's degree"
+    },
+    {
+     "code": "24",
+     "label": "Doctorate degree"
+    }
+   ]
+  },
+  "SCHG": {
+   "type": "ordinal",
+   "min": 8.0,
+   "q01": 11.0,
+   "median": 15.0,
+   "q99": 16.0,
+   "max": 16.0,
+   "missing_share": 0.8575,
+   "structural": true,
+   "values": [
+    {
+     "code": "8",
+     "label": "Grade 6"
+    },
+    {
+     "code": "9",
+     "label": "Grade 7"
+    },
+    {
+     "code": "10",
+     "label": "Grade 8"
+    },
+    {
+     "code": "11",
+     "label": "Grade 9"
+    },
+    {
+     "code": "12",
+     "label": "Grade 10"
+    },
+    {
+     "code": "13",
+     "label": "Grade 11"
+    },
+    {
+     "code": "14",
+     "label": "Grade 12"
+    },
+    {
+     "code": "15",
+     "label": "College undergraduate years (freshman to senior)"
+    },
+    {
+     "code": "16",
+     "label": "Graduate or professional school beyond a bachelor's degree"
+    }
+   ]
+  },
+  "ENG": {
+   "type": "ordinal",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 1.0,
+   "q99": 4.0,
+   "max": 4.0,
+   "missing_share": 0.5744,
+   "structural": true,
+   "values": [
+    {
+     "code": "1",
+     "label": "Very well"
+    },
+    {
+     "code": "2",
+     "label": "Well"
+    },
+    {
+     "code": "3",
+     "label": "Not well"
+    },
+    {
+     "code": "4",
+     "label": "Not at all"
+    }
+   ]
+  },
+  "GCM": {
+   "type": "ordinal",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 4.0,
+   "q99": 5.0,
+   "max": 5.0,
+   "missing_share": 0.9937,
+   "structural": false,
+   "values": [
+    {
+     "code": "1",
+     "label": "Less than 6 months"
+    },
+    {
+     "code": "2",
+     "label": "6 to 11 months"
+    },
+    {
+     "code": "3",
+     "label": "1 or 2 years"
+    },
+    {
+     "code": "4",
+     "label": "3 or 4 years"
+    },
+    {
+     "code": "5",
+     "label": "5 or more years"
+    }
+   ]
+  },
+  "MARHT": {
+   "type": "ordinal",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 1.0,
+   "q99": 3.0,
+   "max": 3.0,
+   "missing_share": 0.3592,
+   "structural": true,
+   "values": [
+    {
+     "code": "1",
+     "label": "One time"
+    },
+    {
+     "code": "2",
+     "label": "Two times"
+    },
+    {
+     "code": "3",
+     "label": "Three or more times"
+    }
+   ]
+  },
+  "WKL": {
+   "type": "ordinal",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 1.0,
+   "q99": 3.0,
+   "max": 3.0,
+   "missing_share": 0.0146,
+   "structural": true,
+   "values": [
+    {
+     "code": "1",
+     "label": "Within the past 12 months"
+    },
+    {
+     "code": "2",
+     "label": "1-5 years ago"
+    },
+    {
+     "code": "3",
+     "label": "Over 5 years ago or never worked"
+    }
+   ]
+  },
+  "DECADE": {
+   "type": "ordinal",
+   "min": 1.0,
+   "q01": 2.0,
+   "median": 6.0,
+   "q99": 8.0,
+   "max": 8.0,
+   "missing_share": 0.6779,
+   "structural": false,
+   "values": [
+    {
+     "code": "1",
+     "label": "Before 1950"
+    },
+    {
+     "code": "2",
+     "label": "1950 - 1959"
+    },
+    {
+     "code": "3",
+     "label": "1960 - 1969"
+    },
+    {
+     "code": "4",
+     "label": "1970 - 1979"
+    },
+    {
+     "code": "5",
+     "label": "1980 - 1989"
+    },
+    {
+     "code": "6",
+     "label": "1990 - 1999"
+    },
+    {
+     "code": "7",
+     "label": "2000 - 2009"
+    },
+    {
+     "code": "8",
+     "label": "2010 or later"
+    }
+   ]
+  },
+  "DRAT": {
+   "type": "ordinal",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 4.0,
+   "q99": 6.0,
+   "max": 6.0,
+   "missing_share": 0.9876,
+   "structural": false,
+   "values": [
+    {
+     "code": "1",
+     "label": "0 percent"
+    },
+    {
+     "code": "2",
+     "label": "10 or 20 percent"
+    },
+    {
+     "code": "3",
+     "label": "30 or 40 percent"
+    },
+    {
+     "code": "4",
+     "label": "50 or 60 percent"
+    },
+    {
+     "code": "5",
+     "label": "70, 80, 90, or 100 percent"
+    },
+    {
+     "code": "6",
+     "label": "Not reported"
+    }
+   ]
+  },
+  "DRIVESP": {
+   "type": "ordinal",
+   "min": 1.0,
+   "q01": 1.0,
+   "median": 1.0,
+   "q99": 4.0,
+   "max": 6.0,
+   "missing_share": 0.6003,
+   "structural": false,
+   "values": [
+    {
+     "code": "1",
+     "label": "1.000 vehicles (Drove alone)"
+    },
+    {
+     "code": "2",
+     "label": "0.500 vehicles (In a 2-person carpool)"
+    },
+    {
+     "code": "3",
+     "label": "0.333 vehicles (In a 3-person carpool)"
+    },
+    {
+     "code": "4",
+     "label": "0.250 vehicles (In a 4-person carpool)"
+    },
+    {
+     "code": "5",
+     "label": "0.200 vehicles (In a 5- or 6-person carpool)"
+    },
+    {
+     "code": "6",
+     "label": "0.143 vehicles (In a 7-or-more person carpool)"
+    }
+   ]
+  },
+  "DDRS": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9597,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0403,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "DEAR": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.957,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.043,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "DEYE": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.9716,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.0284,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "DOUT": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9274,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0726,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "DPHY": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9181,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0819,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "DREM": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9361,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0639,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "FER": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9519,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0481,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.7297
+  },
+  "GCL": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9583,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0417,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.2253
+  },
+  "HINS1": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.5203,
+     "label": "Yes"
+    },
+    {
+     "code": "2",
+     "share": 0.4797,
+     "label": "No"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "HINS2": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.8485,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.1515,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "HINS3": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.7592,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.2408,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "HINS4": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.7722,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.2278,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "HINS5": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.9757,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.0243,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "HINS6": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.9803,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.0197,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "HINS7": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.9962,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.0038,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "LANX": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.5744,
+     "label": "No, speaks only English"
+    },
+    {
+     "code": "1.0",
+     "share": 0.4256,
+     "label": "Yes, speaks another language"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "MARHD": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9918,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0082,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.3592
+  },
+  "MARHM": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9767,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0233,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.3592
+  },
+  "MARHW": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9908,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0092,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.3592
+  },
+  "WRK": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1.0",
+     "share": 0.5754,
+     "label": "Worked"
+    },
+    {
+     "code": "2.0",
+     "share": 0.4246,
+     "label": "Did not work"
+    }
+   ],
+   "missing_share": 0.1588
+  },
+  "SCIENGP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.555,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.445,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.6558
+  },
+  "SCIENGRLP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2.0",
+     "share": 0.9083,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0917,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.6558
+  },
+  "SEX": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.5095,
+     "label": "Female"
+    },
+    {
+     "code": "1",
+     "share": 0.4905,
+     "label": "Male"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "DIS": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.8426,
+     "label": "Without a disability"
+    },
+    {
+     "code": "1",
+     "share": 0.1574,
+     "label": "With a disability"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "HICOV": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.9359,
+     "label": "With health insurance coverage"
+    },
+    {
+     "code": "2",
+     "share": 0.0641,
+     "label": "No health insurance coverage"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "PRIVCOV": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.6528,
+     "label": "With private health insurance coverage"
+    },
+    {
+     "code": "2",
+     "share": 0.3472,
+     "label": "Without private health insurance coverage"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "PUBCOV": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "2",
+     "share": 0.5835,
+     "label": "Without public health coverage"
+    },
+    {
+     "code": "1",
+     "share": 0.4165,
+     "label": "With public health coverage"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "NATIVITY": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.693,
+     "label": "Native"
+    },
+    {
+     "code": "2",
+     "share": 0.307,
+     "label": "Foreign born"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "OC": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "0.0",
+     "share": 0.9603,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0397,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0634
+  },
+  "RC": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "0.0",
+     "share": 0.9549,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0451,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0634
+  },
+  "RACAIAN": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "0",
+     "share": 0.9641,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.0359,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "RACASN": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "0",
+     "share": 0.8009,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.1991,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "RACBLK": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "0",
+     "share": 0.9402,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.0598,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "RACNH": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "0",
+     "share": 0.9977,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.0023,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "RACPI": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "0",
+     "share": 0.9947,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.0053,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "RACSOR": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "0",
+     "share": 0.7132,
+     "label": "No"
+    },
+    {
+     "code": "1",
+     "share": 0.2868,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "RACWHT": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.5815,
+     "label": "Yes"
+    },
+    {
+     "code": "0",
+     "share": 0.4185,
+     "label": "No"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "CIT": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.6779,
+     "label": "Born in the United States"
+    },
+    {
+     "code": "4",
+     "share": 0.1813,
+     "label": "U.S. citizen by naturalization"
+    },
+    {
+     "code": "5",
+     "share": 0.1257,
+     "label": "Not a U.S. citizen"
+    },
+    {
+     "code": "3",
+     "share": 0.0132,
+     "label": "Born abroad of U.S. citizen parent or parents"
+    },
+    {
+     "code": "2",
+     "share": 0.0019,
+     "label": "Born in Puerto Rico, Guam, the U.S. Virgin Islands, or Northern Marianas"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "COW": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1.0",
+     "share": 0.6253,
+     "label": "Employee of a private for-profit company or business, or of an individual, for wages, salary, or commissions"
+    },
+    {
+     "code": "3.0",
+     "share": 0.0846,
+     "label": "Local government employee (city, county, etc.)"
+    },
+    {
+     "code": "2.0",
+     "share": 0.0816,
+     "label": "Employee of a private not-for-profit, tax-exempt, or charitable organization"
+    },
+    {
+     "code": "6.0",
+     "share": 0.0805,
+     "label": "Self-employed in own not incorporated business, professional practice, or farm"
+    },
+    {
+     "code": "4.0",
+     "share": 0.0447,
+     "label": "State government employee"
+    },
+    {
+     "code": "7.0",
+     "share": 0.0414,
+     "label": "Self-employed in own incorporated business, professional practice or farm"
+    },
+    {
+     "code": "5.0",
+     "share": 0.031,
+     "label": "Federal government employee"
+    },
+    {
+     "code": "9.0",
+     "share": 0.0074,
+     "label": "Unemployed and last worked 5 years ago or earlier or never worked"
+    },
+    {
+     "code": "8.0",
+     "share": 0.0035,
+     "label": "Working without pay in family business or farm"
+    }
+   ],
+   "missing_share": 0.2973
+  },
+  "MAR": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.4789,
+     "label": "Married"
+    },
+    {
+     "code": "5",
+     "share": 0.3592,
+     "label": "Never married or under 15 years old"
+    },
+    {
+     "code": "3",
+     "share": 0.0913,
+     "label": "Divorced"
+    },
+    {
+     "code": "2",
+     "share": 0.054,
+     "label": "Widowed"
+    },
+    {
+     "code": "4",
+     "share": 0.0166,
+     "label": "Separated"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "MSP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1.0",
+     "share": 0.4418,
+     "label": "Now married, spouse present"
+    },
+    {
+     "code": "6.0",
+     "share": 0.3592,
+     "label": "Never married"
+    },
+    {
+     "code": "4.0",
+     "share": 0.0913,
+     "label": "Divorced"
+    },
+    {
+     "code": "3.0",
+     "share": 0.054,
+     "label": "Widowed"
+    },
+    {
+     "code": "2.0",
+     "share": 0.0371,
+     "label": "Now married, spouse absent"
+    },
+    {
+     "code": "5.0",
+     "share": 0.0166,
+     "label": "Separated"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "MIG": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1.0",
+     "share": 0.8835,
+     "label": "Yes, same house (nonmovers)"
+    },
+    {
+     "code": "3.0",
+     "share": 0.1086,
+     "label": "No, different house in US or Puerto Rico"
+    },
+    {
+     "code": "2.0",
+     "share": 0.0078,
+     "label": "No, outside US and Puerto Rico"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "MIL": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "4.0",
+     "share": 0.939,
+     "label": "Never served in the military"
+    },
+    {
+     "code": "2.0",
+     "share": 0.0466,
+     "label": "On active duty in the past, but not now"
+    },
+    {
+     "code": "3.0",
+     "share": 0.0075,
+     "label": "Only on active duty for training in Reserves/National Guard"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0069,
+     "label": "Now on active duty"
+    }
+   ],
+   "missing_share": 0.0293
+  },
+  "SCH": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1.0",
+     "share": 0.8575,
+     "label": "No, has not attended in the last 3 months"
+    },
+    {
+     "code": "2.0",
+     "share": 0.116,
+     "label": "Yes, public school or public college"
+    },
+    {
+     "code": "3.0",
+     "share": 0.0265,
+     "label": "Yes, private school or college or home school"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "ESR": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1.0",
+     "share": 0.5447,
+     "label": "Civilian employed, at work"
+    },
+    {
+     "code": "6.0",
+     "share": 0.4025,
+     "label": "Not in labor force"
+    },
+    {
+     "code": "3.0",
+     "share": 0.0311,
+     "label": "Unemployed"
+    },
+    {
+     "code": "2.0",
+     "share": 0.0148,
+     "label": "Civilian employed, with a job but not at work"
+    },
+    {
+     "code": "4.0",
+     "share": 0.0069,
+     "label": "Armed forces, at work"
+    },
+    {
+     "code": "5.0",
+     "share": 0.0001,
+     "label": "Armed forces, with a job but not at work"
+    }
+   ],
+   "missing_share": 0.0146
+  },
+  "PAOC": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "4.0",
+     "share": 0.7709,
+     "label": "Females with no own children"
+    },
+    {
+     "code": "2.0",
+     "share": 0.1398,
+     "label": "Females with own children 6 to 17 years only"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0475,
+     "label": "Females with own children under 6 years only"
+    },
+    {
+     "code": "3.0",
+     "share": 0.0418,
+     "label": "Females with own children under 6 years and 6 to 17 years"
+    }
+   ],
+   "missing_share": 0.5224
+  },
+  "WAOB": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.6779,
+     "label": "US state (POBP = 001-059)"
+    },
+    {
+     "code": "4",
+     "share": 0.1429,
+     "label": "Asia (POBP = 158-159,161,200-299)"
+    },
+    {
+     "code": "3",
+     "share": 0.14,
+     "label": "Latin America (POBP = 303,310-399)"
+    },
+    {
+     "code": "5",
+     "share": 0.0243,
+     "label": "Europe (POBP = 100-157,160,162-199)"
+    },
+    {
+     "code": "6",
+     "share": 0.0053,
+     "label": "Africa (POBP = 400-499)"
+    },
+    {
+     "code": "7",
+     "share": 0.005,
+     "label": "Northern America (POBP = 300-302,304-309)"
+    },
+    {
+     "code": "8",
+     "share": 0.0025,
+     "label": "Oceania and at Sea (POBP = 060,500-554)"
+    },
+    {
+     "code": "2",
+     "share": 0.0021,
+     "label": "PR and US Island Areas (POBP = 061-099)"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "ANC": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.5924,
+     "label": "Single"
+    },
+    {
+     "code": "2",
+     "share": 0.2082,
+     "label": "Multiple"
+    },
+    {
+     "code": "4",
+     "share": 0.1833,
+     "label": "Not reported"
+    },
+    {
+     "code": "3",
+     "share": 0.016,
+     "label": "Unclassified"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "HIMRKS": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "0",
+     "share": 0.8487,
+     "label": "Categorically ineligible for subsidy"
+    },
+    {
+     "code": "2",
+     "share": 0.1256,
+     "label": "Direct purchase coverage, without a premium subsidy"
+    },
+    {
+     "code": "1",
+     "share": 0.0257,
+     "label": "Direct purchase coverage, with premium subsidy"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "RAC1P": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.4317,
+     "label": "White alone"
+    },
+    {
+     "code": "6",
+     "share": 0.1782,
+     "label": "Asian alone"
+    },
+    {
+     "code": "8",
+     "share": 0.1634,
+     "label": "Some Other Race alone"
+    },
+    {
+     "code": "9",
+     "share": 0.1598,
+     "label": "Two or More Races"
+    },
+    {
+     "code": "2",
+     "share": 0.0477,
+     "label": "Black or African American alone"
+    },
+    {
+     "code": "3",
+     "share": 0.0126,
+     "label": "American Indian alone"
+    },
+    {
+     "code": "7",
+     "share": 0.0036,
+     "label": "Native Hawaiian and Other Pacific Islander alone"
+    },
+    {
+     "code": "5",
+     "share": 0.0029,
+     "label": "American Indian and Alaska Native tribes specified; or American Indian or Alaska Native, not specified and no other races"
+    },
+    {
+     "code": "4",
+     "share": 0.0001,
+     "label": "Alaska Native alone"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "HISP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.6611,
+     "label": "Not Spanish/Hispanic/Latino"
+    },
+    {
+     "code": "2",
+     "share": 0.2686,
+     "label": "Mexican"
+    },
+    {
+     "code": "11",
+     "share": 0.0168,
+     "label": "Salvadoran"
+    },
+    {
+     "code": "24",
+     "share": 0.0141,
+     "label": "All Other Spanish/Hispanic/Latino"
+    },
+    {
+     "code": "7",
+     "share": 0.0105,
+     "label": "Guatemalan"
+    },
+    {
+     "code": "3",
+     "share": 0.005,
+     "label": "Puerto Rican"
+    },
+    {
+     "code": "23",
+     "share": 0.0041,
+     "label": "Spaniard"
+    },
+    {
+     "code": "19",
+     "share": 0.003,
+     "label": "Peruvian"
+    },
+    {
+     "code": "9",
+     "share": 0.0027,
+     "label": "Nicaraguan"
+    },
+    {
+     "code": "4",
+     "share": 0.0026,
+     "label": "Cuban"
+    },
+    {
+     "code": "16",
+     "share": 0.0026,
+     "label": "Colombian"
+    },
+    {
+     "code": "8",
+     "share": 0.0021,
+     "label": "Honduran"
+    },
+    {
+     "code": "17",
+     "share": 0.0014,
+     "label": "Ecuadorian"
+    },
+    {
+     "code": "13",
+     "share": 0.0014,
+     "label": "Argentinean"
+    },
+    {
+     "code": "6",
+     "share": 0.0007,
+     "label": "Costa Rican"
+    },
+    {
+     "code": "15",
+     "share": 0.0007,
+     "label": "Chilean"
+    },
+    {
+     "code": "21",
+     "share": 0.0006,
+     "label": "Venezuelan"
+    },
+    {
+     "code": "5",
+     "share": 0.0005,
+     "label": "Dominican"
+    },
+    {
+     "code": "10",
+     "share": 0.0005,
+     "label": "Panamanian"
+    },
+    {
+     "code": "14",
+     "share": 0.0003,
+     "label": "Bolivian"
+    },
+    {
+     "code": "12",
+     "share": 0.0002,
+     "label": "Other Central American"
+    },
+    {
+     "code": "20",
+     "share": 0.0002,
+     "label": "Uruguayan"
+    },
+    {
+     "code": "22",
+     "share": 0.0001,
+     "label": "Other South American"
+    },
+    {
+     "code": "18",
+     "share": 0.0,
+     "label": "Paraguayan"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "RELSHIPP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "20",
+     "share": 0.4168,
+     "label": "Reference person"
+    },
+    {
+     "code": "21",
+     "share": 0.2078,
+     "label": "Opposite-sex husband/wife/spouse"
+    },
+    {
+     "code": "25",
+     "share": 0.1459,
+     "label": "Biological son or daughter"
+    },
+    {
+     "code": "38",
+     "share": 0.0388,
+     "label": "Noninstitutionalized group quarters population"
+    },
+    {
+     "code": "22",
+     "share": 0.0276,
+     "label": "Opposite-sex unmarried partner"
+    },
+    {
+     "code": "34",
+     "share": 0.0258,
+     "label": "Roommate or housemate"
+    },
+    {
+     "code": "29",
+     "share": 0.0256,
+     "label": "Father or mother"
+    },
+    {
+     "code": "37",
+     "share": 0.0246,
+     "label": "Institutionalized group quarters population"
+    },
+    {
+     "code": "28",
+     "share": 0.0179,
+     "label": "Brother or sister"
+    },
+    {
+     "code": "33",
+     "share": 0.0175,
+     "label": "Other relative"
+    },
+    {
+     "code": "36",
+     "share": 0.0137,
+     "label": "Other nonrelative"
+    },
+    {
+     "code": "30",
+     "share": 0.0094,
+     "label": "Grandchild"
+    },
+    {
+     "code": "32",
+     "share": 0.0072,
+     "label": "Son-in-law or daughter-in-law"
+    },
+    {
+     "code": "27",
+     "share": 0.0066,
+     "label": "Stepson or stepdaughter"
+    },
+    {
+     "code": "31",
+     "share": 0.0063,
+     "label": "Parent-in-law"
+    },
+    {
+     "code": "23",
+     "share": 0.0035,
+     "label": "Same-sex husband/wife/spouse"
+    },
+    {
+     "code": "26",
+     "share": 0.0029,
+     "label": "Adopted son or daughter"
+    },
+    {
+     "code": "24",
+     "share": 0.0019,
+     "label": "Same-sex unmarried partner"
+    },
+    {
+     "code": "35",
+     "share": 0.0002,
+     "label": "Foster child"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "JWTRNS": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1.0",
+     "share": 0.7355,
+     "label": "Car, truck, or van"
+    },
+    {
+     "code": "11.0",
+     "share": 0.1852,
+     "label": "Worked from home"
+    },
+    {
+     "code": "10.0",
+     "share": 0.0274,
+     "label": "Walked"
+    },
+    {
+     "code": "2.0",
+     "share": 0.0184,
+     "label": "Bus"
+    },
+    {
+     "code": "12.0",
+     "share": 0.0121,
+     "label": "Other method"
+    },
+    {
+     "code": "9.0",
+     "share": 0.0084,
+     "label": "Bicycle"
+    },
+    {
+     "code": "3.0",
+     "share": 0.0047,
+     "label": "Subway or elevated rail"
+    },
+    {
+     "code": "8.0",
+     "share": 0.0028,
+     "label": "Motorcycle"
+    },
+    {
+     "code": "4.0",
+     "share": 0.0022,
+     "label": "Long-distance train or commuter rail"
+    },
+    {
+     "code": "7.0",
+     "share": 0.0016,
+     "label": "Taxicab"
+    },
+    {
+     "code": "5.0",
+     "share": 0.0012,
+     "label": "Light rail, streetcar, or trolley"
+    },
+    {
+     "code": "6.0",
+     "share": 0.0005,
+     "label": "Ferryboat"
+    }
+   ],
+   "missing_share": 0.4565
+  },
+  "NWAB": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "3.0",
+     "share": 0.6173,
+     "label": "Did not report"
+    },
+    {
+     "code": "2.0",
+     "share": 0.368,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0148,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0146
+  },
+  "NWAV": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "5.0",
+     "share": 0.9341,
+     "label": "Did not report"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0374,
+     "label": "Yes"
+    },
+    {
+     "code": "3.0",
+     "share": 0.0234,
+     "label": "No, other reasons"
+    },
+    {
+     "code": "2.0",
+     "share": 0.005,
+     "label": "No, temporarily ill"
+    },
+    {
+     "code": "4.0",
+     "share": 0.0,
+     "label": "No, unspecified"
+    }
+   ],
+   "missing_share": 0.0146
+  },
+  "NWLA": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "3.0",
+     "share": 0.6035,
+     "label": "Did not report"
+    },
+    {
+     "code": "2.0",
+     "share": 0.3893,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0071,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0146
+  },
+  "NWLK": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "3.0",
+     "share": 0.6151,
+     "label": "Did not report"
+    },
+    {
+     "code": "2.0",
+     "share": 0.3476,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0373,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0146
+  },
+  "NWRE": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "3.0",
+     "share": 0.9605,
+     "label": "Did not report"
+    },
+    {
+     "code": "2.0",
+     "share": 0.0368,
+     "label": "No"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0027,
+     "label": "Yes"
+    }
+   ],
+   "missing_share": 0.0146
+  },
+  "QTRBIR": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "3",
+     "share": 0.2615,
+     "label": "July through September"
+    },
+    {
+     "code": "4",
+     "share": 0.249,
+     "label": "October through December"
+    },
+    {
+     "code": "1",
+     "share": 0.2453,
+     "label": "January through March"
+    },
+    {
+     "code": "2",
+     "share": 0.2443,
+     "label": "April through June"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "OCCP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "440.0",
+     "share": 0.0286,
+     "label": "MGR-Other Managers"
+    },
+    {
+     "code": "4720.0",
+     "share": 0.0223,
+     "label": "SAL-Cashiers"
+    },
+    {
+     "code": "4760.0",
+     "share": 0.0202,
+     "label": "SAL-Retail Salespersons"
+    },
+    {
+     "code": "1021.0",
+     "share": 0.0194,
+     "label": "CMM-Software Developers"
+    },
+    {
+     "code": "9130.0",
+     "share": 0.0192,
+     "label": "TRN-Driver/Sales Workers And Truck Drivers"
+    },
+    {
+     "code": "3602.0",
+     "share": 0.0176,
+     "label": "HLS-Personal Care Aides"
+    },
+    {
+     "code": "3255.0",
+     "share": 0.0171,
+     "label": "MED-Registered Nurses"
+    },
+    {
+     "code": "2310.0",
+     "share": 0.017,
+     "label": "EDU-Elementary And Middle School Teachers"
+    },
+    {
+     "code": "5240.0",
+     "share": 0.0166,
+     "label": "OFF-Customer Service Representatives"
+    },
+    {
+     "code": "9620.0",
+     "share": 0.0155,
+     "label": "TRN-Laborers And Freight, Stock, And Material Movers, Hand"
+    },
+    {
+     "code": "4700.0",
+     "share": 0.0144,
+     "label": "SAL-First-Line Supervisors Of Retail Sales Workers"
+    },
+    {
+     "code": "4220.0",
+     "share": 0.0132,
+     "label": "CLN-Janitors And Building Cleaners"
+    },
+    {
+     "code": "4020.0",
+     "share": 0.0125,
+     "label": "EAT-Cooks"
+    },
+    {
+     "code": "4110.0",
+     "share": 0.0122,
+     "label": "EAT-Waiters And Waitresses"
+    },
+    {
+     "code": "5740.0",
+     "share": 0.0119,
+     "label": "OFF-Secretaries And Administrative Assistants, Except Legal, Medical, And Executive"
+    },
+    {
+     "code": "6260.0",
+     "share": 0.0116,
+     "label": "CON-Construction Laborers"
+    },
+    {
+     "code": "10.0",
+     "share": 0.0115,
+     "label": "MGR-Chief Executives And Legislators"
+    },
+    {
+     "code": "6050.0",
+     "share": 0.0114,
+     "label": "FFF-Other Agricultural Workers"
+    },
+    {
+     "code": "5860.0",
+     "share": 0.0111,
+     "label": "OFF-Office Clerks, General"
+    },
+    {
+     "code": "800.0",
+     "share": 0.0109,
+     "label": "FIN-Accountants And Auditors"
+    },
+    {
+     "code": "2205.0",
+     "share": 0.0104,
+     "label": "EDU-Postsecondary Teachers"
+    },
+    {
+     "code": "9645.0",
+     "share": 0.0103,
+     "label": "TRN-Stockers And Order Fillers"
+    },
+    {
+     "code": "2100.0",
+     "share": 0.0091,
+     "label": "LGL-Lawyers, And Judges, Magistrates, And Other Judicial Workers"
+    },
+    {
+     "code": "2545.0",
+     "share": 0.0091,
+     "label": "EDU-Teaching Assistants"
+    },
+    {
+     "code": "4230.0",
+     "share": 0.0087,
+     "label": "CLN-Maids And Housekeeping Cleaners"
+    },
+    {
+     "code": "120.0",
+     "share": 0.0082,
+     "label": "MGR-Financial Managers"
+    },
+    {
+     "code": "5120.0",
+     "share": 0.0081,
+     "label": "OFF-Bookkeeping, Accounting, And Auditing Clerks"
+    },
+    {
+     "code": "4251.0",
+     "share": 0.0076,
+     "label": "CLN-Landscaping And Groundskeeping Workers"
+    },
+    {
+     "code": "4600.0",
+     "share": 0.0075,
+     "label": "PRS-Childcare Workers"
+    },
+    {
+     "code": "4920.0",
+     "share": 0.0074,
+     "label": "SAL-Real Estate Brokers And Sales Agents"
+    },
+    {
+     "code": "9920.0",
+     "share": 0.0074,
+     "label": "Unemployed, With No Work Experience In The Last 5 Years Or Earlier Or Never Worked"
+    },
+    {
+     "code": "2320.0",
+     "share": 0.0073,
+     "label": "EDU-Secondary School Teachers"
+    },
+    {
+     "code": "4055.0",
+     "share": 0.0072,
+     "label": "EAT-Fast Food And Counter Workers"
+    },
+    {
+     "code": "4850.0",
+     "share": 0.0071,
+     "label": "SAL-Sales Representatives, Wholesale And Manufacturing"
+    },
+    {
+     "code": "5400.0",
+     "share": 0.007,
+     "label": "OFF-Receptionists And Information Clerks"
+    },
+    {
+     "code": "710.0",
+     "share": 0.0069,
+     "label": "BUS-Management Analysts"
+    },
+    {
+     "code": "20.0",
+     "share": 0.0068,
+     "label": "MGR-General And Operations Managers"
+    },
+    {
+     "code": "3930.0",
+     "share": 0.0067,
+     "label": "PRT-Security Guards And Gambling Surveillance Officers"
+    },
+    {
+     "code": "5000.0",
+     "share": 0.0063,
+     "label": "OFF-First-Line Supervisors Of Office And Administrative Support Workers"
+    },
+    {
+     "code": "220.0",
+     "share": 0.0062,
+     "label": "MGR-Construction Managers"
+    },
+    {
+     "code": "3090.0",
+     "share": 0.0062,
+     "label": "MED-Physicians"
+    },
+    {
+     "code": "1530.0",
+     "share": 0.0061,
+     "label": "ENG-Other Engineers"
+    },
+    {
+     "code": "230.0",
+     "share": 0.006,
+     "label": "MGR-Education And Childcare Administrators"
+    },
+    {
+     "code": "630.0",
+     "share": 0.006,
+     "label": "BUS-Human Resources Workers"
+    },
+    {
+     "code": "2360.0",
+     "share": 0.0059,
+     "label": "EDU-Other Teachers and Instructors"
+    },
+    {
+     "code": "4710.0",
+     "share": 0.0059,
+     "label": "SAL-First-Line Supervisors Of Non-Retail Sales Workers"
+    },
+    {
+     "code": "6230.0",
+     "share": 0.0058,
+     "label": "CON-Carpenters"
+    },
+    {
+     "code": "4030.0",
+     "share": 0.0055,
+     "label": "EAT-Food Preparation Workers"
+    },
+    {
+     "code": "705.0",
+     "share": 0.0055,
+     "label": "BUS-Project Management Specialists"
+    },
+    {
+     "code": "8990.0",
+     "share": 0.0055,
+     "label": "PRD-Miscellaneous Production Workers, Including Equipment Operators And Tenders"
+    },
+    {
+     "code": "8740.0",
+     "share": 0.0053,
+     "label": "PRD-Inspectors, Testers, Sorters, Samplers, And Weighers"
+    },
+    {
+     "code": "7750.0",
+     "share": 0.0052,
+     "label": "PRD-Other Assemblers And Fabricators"
+    },
+    {
+     "code": "310.0",
+     "share": 0.0048,
+     "label": "MGR-Food Service Managers"
+    },
+    {
+     "code": "9640.0",
+     "share": 0.0047,
+     "label": "TRN-Packers And Packagers, Hand"
+    },
+    {
+     "code": "3603.0",
+     "share": 0.0046,
+     "label": "HLS-Nursing Assistants"
+    },
+    {
+     "code": "410.0",
+     "share": 0.0046,
+     "label": "MGR-Property, Real Estate, And Community Association Managers"
+    },
+    {
+     "code": "5510.0",
+     "share": 0.0045,
+     "label": "OFF-Couriers And Messengers"
+    },
+    {
+     "code": "51.0",
+     "share": 0.0045,
+     "label": "MGR-Marketing Managers"
+    },
+    {
+     "code": "4510.0",
+     "share": 0.0044,
+     "label": "PRS-Hairdressers, Hairstylists, And Cosmetologists"
+    },
+    {
+     "code": "1108.0",
+     "share": 0.0044,
+     "label": "CMM-Computer Occupations, All Other"
+    }
+   ],
+   "missing_share": 0.2973
+  },
+  "INDP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "8680.0",
+     "share": 0.0596,
+     "label": "ENT-Restaurants And Other Food Services"
+    },
+    {
+     "code": "770.0",
+     "share": 0.0578,
+     "label": "CON-Construction (The Cleaning Of Buildings And Dwellings Is Incidental During Construction And Immediately After Construction)"
+    },
+    {
+     "code": "7860.0",
+     "share": 0.0558,
+     "label": "EDU-Elementary And Secondary Schools"
+    },
+    {
+     "code": "8191.0",
+     "share": 0.037,
+     "label": "MED-General Medical And Surgical Hospitals, And Specialty (Except Psychiatric And Substance Abuse) Hospitals"
+    },
+    {
+     "code": "7380.0",
+     "share": 0.0297,
+     "label": "PRF-Computer Systems Design And Related Services"
+    },
+    {
+     "code": "7870.0",
+     "share": 0.0281,
+     "label": "EDU-Colleges, Universities, And Professional Schools, Including Junior Colleges"
+    },
+    {
+     "code": "8370.0",
+     "share": 0.0176,
+     "label": "SCA-Individual And Family Services"
+    },
+    {
+     "code": "9470.0",
+     "share": 0.0167,
+     "label": "ADM-Justice, Public Order, And Safety Activities"
+    },
+    {
+     "code": "4971.0",
+     "share": 0.0162,
+     "label": "RET-Supermarkets and Other Grocery (Except Convenience) Stores"
+    },
+    {
+     "code": "8590.0",
+     "share": 0.0162,
+     "label": "ENT-Other Amusement, Gambling, And Recreation Industries"
+    },
+    {
+     "code": "170.0",
+     "share": 0.0145,
+     "label": "AGR-Crop Production"
+    },
+    {
+     "code": "7071.0",
+     "share": 0.0145,
+     "label": "FIN-Lessors Of Real Estate, And Offices Of Real Estate Agents And Brokers"
+    },
+    {
+     "code": "8090.0",
+     "share": 0.0137,
+     "label": "MED-Outpatient Care Centers"
+    },
+    {
+     "code": "7390.0",
+     "share": 0.0135,
+     "label": "PRF-Management, Scientific, And Technical Consulting Services"
+    },
+    {
+     "code": "7270.0",
+     "share": 0.0123,
+     "label": "PRF-Legal Services"
+    },
+    {
+     "code": "5391.0",
+     "share": 0.0117,
+     "label": "RET-General Merchandise Stores, Including Warehouse Clubs and Supercenters"
+    },
+    {
+     "code": "7290.0",
+     "share": 0.0109,
+     "label": "PRF-Architectural, Engineering, And Related Services"
+    },
+    {
+     "code": "9480.0",
+     "share": 0.0103,
+     "label": "ADM-Administration Of Human Resource Programs"
+    },
+    {
+     "code": "6380.0",
+     "share": 0.0099,
+     "label": "TRN-Couriers And Messengers"
+    },
+    {
+     "code": "6570.0",
+     "share": 0.0096,
+     "label": "INF-Motion Pictures And Video Industries"
+    },
+    {
+     "code": "3390.0",
+     "share": 0.0092,
+     "label": "MFG-Electronic Component And Product, N.E.C."
+    },
+    {
+     "code": "7690.0",
+     "share": 0.0091,
+     "label": "PRF-Services To Buildings And Dwellings (Except Cleaning During Construction And Immediately After Construction)"
+    },
+    {
+     "code": "7970.0",
+     "share": 0.0091,
+     "label": "MED-Offices Of Physicians"
+    },
+    {
+     "code": "9370.0",
+     "share": 0.009,
+     "label": "ADM-Executive Offices And Legislative Bodies"
+    },
+    {
+     "code": "8470.0",
+     "share": 0.0089,
+     "label": "SCA-Child Day Care Services"
+    },
+    {
+     "code": "6170.0",
+     "share": 0.0089,
+     "label": "TRN-Truck Transportation"
+    },
+    {
+     "code": "5170.0",
+     "share": 0.0088,
+     "label": "RET-Clothing Stores"
+    },
+    {
+     "code": "7460.0",
+     "share": 0.0087,
+     "label": "PRF-Scientific Research And Development Services"
+    },
+    {
+     "code": "6390.0",
+     "share": 0.0086,
+     "label": "TRN-Warehousing And Storage"
+    },
+    {
+     "code": "7890.0",
+     "share": 0.0082,
+     "label": "EDU-Other Schools And Instruction, And Educational Support Services"
+    },
+    {
+     "code": "7280.0",
+     "share": 0.0082,
+     "label": "PRF-Accounting, Tax Preparation, Bookkeeping, And Payroll Services"
+    },
+    {
+     "code": "7770.0",
+     "share": 0.008,
+     "label": "PRF-Landscaping Services"
+    },
+    {
+     "code": "3580.0",
+     "share": 0.0079,
+     "label": "MFG-Aircraft And Parts"
+    },
+    {
+     "code": "5593.0",
+     "share": 0.0079,
+     "label": "RET-Electronic Shopping And Mail-Order Houses"
+    },
+    {
+     "code": "6970.0",
+     "share": 0.0077,
+     "label": "FIN-Securities, Commodities, Funds, Trusts, And Other Financial Investments"
+    },
+    {
+     "code": "8180.0",
+     "share": 0.0077,
+     "label": "MED-Other Health Care Services"
+    },
+    {
+     "code": "7580.0",
+     "share": 0.0075,
+     "label": "PRF-Employment Services"
+    },
+    {
+     "code": "6870.0",
+     "share": 0.0074,
+     "label": "FIN-Banking And Related Activities"
+    },
+    {
+     "code": "9920.0",
+     "share": 0.0074,
+     "label": "Unemployed, With No Work Experience In The Last 5 Years Or Earlier Or Never Worked"
+    },
+    {
+     "code": "8660.0",
+     "share": 0.0073,
+     "label": "ENT-Traveler Accommodation"
+    },
+    {
+     "code": "3960.0",
+     "share": 0.0071,
+     "label": "MFG-Medical Equipment And Supplies"
+    },
+    {
+     "code": "9290.0",
+     "share": 0.007,
+     "label": "SRV-Private Households"
+    },
+    {
+     "code": "6991.0",
+     "share": 0.0069,
+     "label": "FIN-Insurance Carriers"
+    },
+    {
+     "code": "9160.0",
+     "share": 0.0068,
+     "label": "SRV-Religious Organizations"
+    },
+    {
+     "code": "9170.0",
+     "share": 0.0066,
+     "label": "SRV-Civic, Social, Advocacy Organizations, And Grantmaking And Giving Services"
+    },
+    {
+     "code": "7980.0",
+     "share": 0.0066,
+     "label": "MED-Offices Of Dentists"
+    },
+    {
+     "code": "7680.0",
+     "share": 0.0065,
+     "label": "PRF-Investigation And Security Services"
+    },
+    {
+     "code": "8770.0",
+     "share": 0.0065,
+     "label": "SRV-Automotive Repair And Maintenance"
+    },
+    {
+     "code": "6890.0",
+     "share": 0.0063,
+     "label": "FIN-Nondepository Credit And Related Activities"
+    },
+    {
+     "code": "8980.0",
+     "share": 0.0057,
+     "label": "SRV-Beauty Salons"
+    },
+    {
+     "code": "8170.0",
+     "share": 0.0057,
+     "label": "MED-Home Health Care Services"
+    },
+    {
+     "code": "4670.0",
+     "share": 0.0057,
+     "label": "RET-Automobile Dealers"
+    },
+    {
+     "code": "4470.0",
+     "share": 0.0056,
+     "label": "WHL-Grocery And Related Product Merchant Wholesalers"
+    },
+    {
+     "code": "6290.0",
+     "share": 0.0056,
+     "label": "TRN-Services Incidental To Transportation"
+    },
+    {
+     "code": "6672.0",
+     "share": 0.0055,
+     "label": "INF-Internet Publishing And Broadcasting And Web Search Portals"
+    },
+    {
+     "code": "6992.0",
+     "share": 0.0052,
+     "label": "FIN-Agencies, Brokerages, And Other Insurance Related Activities"
+    },
+    {
+     "code": "4870.0",
+     "share": 0.0051,
+     "label": "RET-Building Material And Supplies Dealers"
+    },
+    {
+     "code": "8290.0",
+     "share": 0.0051,
+     "label": "MED-Residential Care Facilities, Except Skilled Nursing Facilities"
+    },
+    {
+     "code": "8564.0",
+     "share": 0.0051,
+     "label": "ENT-Independent Artists, Writers, And Performers"
+    },
+    {
+     "code": "8270.0",
+     "share": 0.005,
+     "label": "MED-Nursing Care Facilities (Skilled Nursing Facilities)"
+    }
+   ],
+   "missing_share": 0.2973
+  },
+  "FOD1P": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "6203.0",
+     "share": 0.0515,
+     "label": "Business Management And Administration"
+    },
+    {
+     "code": "5200.0",
+     "share": 0.0492,
+     "label": "Psychology"
+    },
+    {
+     "code": "6200.0",
+     "share": 0.0405,
+     "label": "General Business"
+    },
+    {
+     "code": "6107.0",
+     "share": 0.0359,
+     "label": "Nursing"
+    },
+    {
+     "code": "3600.0",
+     "share": 0.0339,
+     "label": "Biology"
+    },
+    {
+     "code": "3301.0",
+     "share": 0.0338,
+     "label": "English Language And Literature"
+    },
+    {
+     "code": "2102.0",
+     "share": 0.0305,
+     "label": "Computer Science"
+    },
+    {
+     "code": "2408.0",
+     "share": 0.0302,
+     "label": "Electrical Engineering"
+    },
+    {
+     "code": "6201.0",
+     "share": 0.0283,
+     "label": "Accounting"
+    },
+    {
+     "code": "5501.0",
+     "share": 0.0272,
+     "label": "Economics"
+    },
+    {
+     "code": "5506.0",
+     "share": 0.025,
+     "label": "Political Science And Government"
+    },
+    {
+     "code": "2300.0",
+     "share": 0.0233,
+     "label": "General Education"
+    },
+    {
+     "code": "1901.0",
+     "share": 0.0232,
+     "label": "Communications"
+    },
+    {
+     "code": "6402.0",
+     "share": 0.0214,
+     "label": "History"
+    },
+    {
+     "code": "5507.0",
+     "share": 0.0209,
+     "label": "Sociology"
+    },
+    {
+     "code": "3401.0",
+     "share": 0.0183,
+     "label": "Liberal Arts"
+    },
+    {
+     "code": "2414.0",
+     "share": 0.0182,
+     "label": "Mechanical Engineering"
+    },
+    {
+     "code": "6207.0",
+     "share": 0.0154,
+     "label": "Finance"
+    },
+    {
+     "code": "6000.0",
+     "share": 0.015,
+     "label": "Fine Arts"
+    },
+    {
+     "code": "3700.0",
+     "share": 0.0147,
+     "label": "Mathematics"
+    },
+    {
+     "code": "6206.0",
+     "share": 0.0144,
+     "label": "Marketing And Marketing Research"
+    },
+    {
+     "code": "2304.0",
+     "share": 0.0143,
+     "label": "Elementary Education"
+    },
+    {
+     "code": "2400.0",
+     "share": 0.0133,
+     "label": "General Engineering"
+    },
+    {
+     "code": "6004.0",
+     "share": 0.0125,
+     "label": "Commercial Art And Graphic Design"
+    },
+    {
+     "code": "5301.0",
+     "share": 0.0124,
+     "label": "Criminal Justice And Fire Protection"
+    },
+    {
+     "code": "2901.0",
+     "share": 0.0123,
+     "label": "Family And Consumer Sciences"
+    },
+    {
+     "code": "5003.0",
+     "share": 0.012,
+     "label": "Chemistry"
+    },
+    {
+     "code": "2406.0",
+     "share": 0.0113,
+     "label": "Civil Engineering"
+    },
+    {
+     "code": "4101.0",
+     "share": 0.0101,
+     "label": "Physical Fitness Parks Recreation And Leisure"
+    },
+    {
+     "code": "1401.0",
+     "share": 0.0099,
+     "label": "Architecture"
+    },
+    {
+     "code": "2407.0",
+     "share": 0.0094,
+     "label": "Computer Engineering"
+    },
+    {
+     "code": "6002.0",
+     "share": 0.0083,
+     "label": "Music"
+    },
+    {
+     "code": "1902.0",
+     "share": 0.0081,
+     "label": "Journalism"
+    },
+    {
+     "code": "4801.0",
+     "share": 0.0078,
+     "label": "Philosophy And Religious Studies"
+    },
+    {
+     "code": "2602.0",
+     "share": 0.0077,
+     "label": "French German Latin And Other Common Foreign Language Studies"
+    },
+    {
+     "code": "5007.0",
+     "share": 0.0077,
+     "label": "Physics"
+    },
+    {
+     "code": "5502.0",
+     "share": 0.0071,
+     "label": "Anthropology And Archeology"
+    },
+    {
+     "code": "6005.0",
+     "share": 0.0068,
+     "label": "Film Video And Photographic Arts"
+    },
+    {
+     "code": "3601.0",
+     "share": 0.0068,
+     "label": "Biochemical Sciences"
+    },
+    {
+     "code": "5404.0",
+     "share": 0.0066,
+     "label": "Social Work"
+    },
+    {
+     "code": "6001.0",
+     "share": 0.0065,
+     "label": "Drama And Theater Arts"
+    },
+    {
+     "code": "1903.0",
+     "share": 0.0065,
+     "label": "Mass Media"
+    },
+    {
+     "code": "2405.0",
+     "share": 0.0064,
+     "label": "Chemical Engineering"
+    },
+    {
+     "code": "2100.0",
+     "share": 0.0063,
+     "label": "Computer And Information Systems"
+    },
+    {
+     "code": "5098.0",
+     "share": 0.0053,
+     "label": "Multi-Disciplinary Or General Science"
+    },
+    {
+     "code": "1501.0",
+     "share": 0.0052,
+     "label": "Area Ethnic And Civilization Studies"
+    },
+    {
+     "code": "1301.0",
+     "share": 0.0051,
+     "label": "Environmental Science"
+    },
+    {
+     "code": "5500.0",
+     "share": 0.0048,
+     "label": "General Social Sciences"
+    },
+    {
+     "code": "6109.0",
+     "share": 0.0048,
+     "label": "Treatment Therapy Professions"
+    },
+    {
+     "code": "4901.0",
+     "share": 0.0042,
+     "label": "Theology And Religious Vocations"
+    },
+    {
+     "code": "2306.0",
+     "share": 0.004,
+     "label": "Physical And Health Education Teaching"
+    },
+    {
+     "code": "6108.0",
+     "share": 0.0039,
+     "label": "Pharmacy Pharmaceutical Sciences And Administration"
+    },
+    {
+     "code": "6211.0",
+     "share": 0.0039,
+     "label": "Hospitality Management"
+    },
+    {
+     "code": "2601.0",
+     "share": 0.0038,
+     "label": "Linguistics And Comparative Language And Literature"
+    },
+    {
+     "code": "2412.0",
+     "share": 0.0038,
+     "label": "Industrial And Manufacturing Engineering"
+    },
+    {
+     "code": "6205.0",
+     "share": 0.0038,
+     "label": "Business Economics"
+    },
+    {
+     "code": "6100.0",
+     "share": 0.0038,
+     "label": "General Medical And Health Services"
+    },
+    {
+     "code": "6102.0",
+     "share": 0.0035,
+     "label": "Communication Disorders Sciences And Services"
+    },
+    {
+     "code": "6212.0",
+     "share": 0.0035,
+     "label": "Management Information Systems And Statistics"
+    },
+    {
+     "code": "6210.0",
+     "share": 0.0035,
+     "label": "International Business"
+    }
+   ],
+   "missing_share": 0.6558
+  },
+  "PUMA": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "6502",
+     "share": 0.0064,
+     "label": ""
+    },
+    {
+     "code": "7301",
+     "share": 0.0062,
+     "label": ""
+    },
+    {
+     "code": "8303",
+     "share": 0.0061,
+     "label": ""
+    },
+    {
+     "code": "300",
+     "share": 0.0061,
+     "label": ""
+    },
+    {
+     "code": "700",
+     "share": 0.0061,
+     "label": ""
+    },
+    {
+     "code": "3717",
+     "share": 0.0058,
+     "label": ""
+    },
+    {
+     "code": "3735",
+     "share": 0.0057,
+     "label": ""
+    },
+    {
+     "code": "5301",
+     "share": 0.0057,
+     "label": ""
+    },
+    {
+     "code": "1500",
+     "share": 0.0053,
+     "label": ""
+    },
+    {
+     "code": "1700",
+     "share": 0.0053,
+     "label": ""
+    },
+    {
+     "code": "7310",
+     "share": 0.0053,
+     "label": ""
+    },
+    {
+     "code": "6501",
+     "share": 0.0052,
+     "label": ""
+    },
+    {
+     "code": "3705",
+     "share": 0.0052,
+     "label": ""
+    },
+    {
+     "code": "3744",
+     "share": 0.0051,
+     "label": ""
+    },
+    {
+     "code": "3710",
+     "share": 0.0051,
+     "label": ""
+    },
+    {
+     "code": "3739",
+     "share": 0.0051,
+     "label": ""
+    },
+    {
+     "code": "3734",
+     "share": 0.0051,
+     "label": ""
+    },
+    {
+     "code": "5908",
+     "share": 0.005,
+     "label": ""
+    },
+    {
+     "code": "5914",
+     "share": 0.005,
+     "label": ""
+    },
+    {
+     "code": "8900",
+     "share": 0.005,
+     "label": ""
+    },
+    {
+     "code": "101",
+     "share": 0.0049,
+     "label": ""
+    },
+    {
+     "code": "5907",
+     "share": 0.0049,
+     "label": ""
+    },
+    {
+     "code": "11103",
+     "share": 0.0049,
+     "label": ""
+    },
+    {
+     "code": "1313",
+     "share": 0.0048,
+     "label": ""
+    },
+    {
+     "code": "3725",
+     "share": 0.0048,
+     "label": ""
+    },
+    {
+     "code": "3711",
+     "share": 0.0048,
+     "label": ""
+    },
+    {
+     "code": "7901",
+     "share": 0.0048,
+     "label": ""
+    },
+    {
+     "code": "7326",
+     "share": 0.0048,
+     "label": ""
+    },
+    {
+     "code": "3767",
+     "share": 0.0048,
+     "label": ""
+    },
+    {
+     "code": "5906",
+     "share": 0.0047,
+     "label": ""
+    },
+    {
+     "code": "3719",
+     "share": 0.0047,
+     "label": ""
+    },
+    {
+     "code": "3748",
+     "share": 0.0047,
+     "label": ""
+    },
+    {
+     "code": "114",
+     "share": 0.0047,
+     "label": ""
+    },
+    {
+     "code": "7316",
+     "share": 0.0046,
+     "label": ""
+    },
+    {
+     "code": "6524",
+     "share": 0.0046,
+     "label": ""
+    },
+    {
+     "code": "7313",
+     "share": 0.0046,
+     "label": ""
+    },
+    {
+     "code": "9903",
+     "share": 0.0046,
+     "label": ""
+    },
+    {
+     "code": "7705",
+     "share": 0.0045,
+     "label": ""
+    },
+    {
+     "code": "2905",
+     "share": 0.0045,
+     "label": ""
+    },
+    {
+     "code": "7111",
+     "share": 0.0045,
+     "label": ""
+    },
+    {
+     "code": "5913",
+     "share": 0.0045,
+     "label": ""
+    },
+    {
+     "code": "8516",
+     "share": 0.0045,
+     "label": ""
+    },
+    {
+     "code": "3732",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "3737",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "10703",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "5918",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "5916",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "7312",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "3724",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "3764",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "10100",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "9706",
+     "share": 0.0043,
+     "label": ""
+    },
+    {
+     "code": "7119",
+     "share": 0.0043,
+     "label": ""
+    },
+    {
+     "code": "5500",
+     "share": 0.0043,
+     "label": ""
+    },
+    {
+     "code": "7330",
+     "share": 0.0043,
+     "label": ""
+    },
+    {
+     "code": "7118",
+     "share": 0.0043,
+     "label": ""
+    },
+    {
+     "code": "9704",
+     "share": 0.0043,
+     "label": ""
+    },
+    {
+     "code": "3730",
+     "share": 0.0043,
+     "label": ""
+    },
+    {
+     "code": "2906",
+     "share": 0.0042,
+     "label": ""
+    },
+    {
+     "code": "2300",
+     "share": 0.0042,
+     "label": ""
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "MIGPUMA": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "3700.0",
+     "share": 0.1922,
+     "label": ""
+    },
+    {
+     "code": "7300.0",
+     "share": 0.0683,
+     "label": ""
+    },
+    {
+     "code": "1.0",
+     "share": 0.0671,
+     "label": "Did not live in the United States or in Puerto Rico one year ago"
+    },
+    {
+     "code": "5900.0",
+     "share": 0.0614,
+     "label": ""
+    },
+    {
+     "code": "8500.0",
+     "share": 0.0554,
+     "label": ""
+    },
+    {
+     "code": "100.0",
+     "share": 0.0522,
+     "label": ""
+    },
+    {
+     "code": "6500.0",
+     "share": 0.038,
+     "label": ""
+    },
+    {
+     "code": "7100.0",
+     "share": 0.0359,
+     "label": ""
+    },
+    {
+     "code": "6700.0",
+     "share": 0.0348,
+     "label": ""
+    },
+    {
+     "code": "1300.0",
+     "share": 0.0261,
+     "label": ""
+    },
+    {
+     "code": "7500.0",
+     "share": 0.0248,
+     "label": ""
+    },
+    {
+     "code": "2900.0",
+     "share": 0.0209,
+     "label": ""
+    },
+    {
+     "code": "1900.0",
+     "share": 0.0203,
+     "label": ""
+    },
+    {
+     "code": "8100.0",
+     "share": 0.0196,
+     "label": ""
+    },
+    {
+     "code": "11100.0",
+     "share": 0.0158,
+     "label": ""
+    },
+    {
+     "code": "7700.0",
+     "share": 0.0128,
+     "label": ""
+    },
+    {
+     "code": "8300.0",
+     "share": 0.0116,
+     "label": ""
+    },
+    {
+     "code": "9900.0",
+     "share": 0.0113,
+     "label": ""
+    },
+    {
+     "code": "5304.0",
+     "share": 0.0109,
+     "label": ""
+    },
+    {
+     "code": "9700.0",
+     "share": 0.0108,
+     "label": ""
+    },
+    {
+     "code": "300.0",
+     "share": 0.0095,
+     "label": ""
+    },
+    {
+     "code": "4100.0",
+     "share": 0.0092,
+     "label": ""
+    },
+    {
+     "code": "10700.0",
+     "share": 0.009,
+     "label": ""
+    },
+    {
+     "code": "9500.0",
+     "share": 0.009,
+     "label": ""
+    },
+    {
+     "code": "3100.0",
+     "share": 0.0088,
+     "label": ""
+    },
+    {
+     "code": "7900.0",
+     "share": 0.0082,
+     "label": ""
+    },
+    {
+     "code": "700.0",
+     "share": 0.0079,
+     "label": ""
+    },
+    {
+     "code": "6100.0",
+     "share": 0.0079,
+     "label": ""
+    },
+    {
+     "code": "11300.0",
+     "share": 0.0068,
+     "label": ""
+    },
+    {
+     "code": "8700.0",
+     "share": 0.0062,
+     "label": ""
+    },
+    {
+     "code": "4700.0",
+     "share": 0.0057,
+     "label": ""
+    },
+    {
+     "code": "1500.0",
+     "share": 0.0055,
+     "label": ""
+    },
+    {
+     "code": "2300.0",
+     "share": 0.0052,
+     "label": ""
+    },
+    {
+     "code": "23300.0",
+     "share": 0.0052,
+     "label": ""
+    },
+    {
+     "code": "490.0",
+     "share": 0.0047,
+     "label": ""
+    },
+    {
+     "code": "3300.0",
+     "share": 0.0046,
+     "label": ""
+    },
+    {
+     "code": "8900.0",
+     "share": 0.0043,
+     "label": ""
+    },
+    {
+     "code": "1700.0",
+     "share": 0.0041,
+     "label": ""
+    },
+    {
+     "code": "400.0",
+     "share": 0.0041,
+     "label": ""
+    },
+    {
+     "code": "1100.0",
+     "share": 0.0038,
+     "label": ""
+    },
+    {
+     "code": "2500.0",
+     "share": 0.0036,
+     "label": ""
+    },
+    {
+     "code": "10100.0",
+     "share": 0.0034,
+     "label": ""
+    },
+    {
+     "code": "5700.0",
+     "share": 0.0032,
+     "label": ""
+    },
+    {
+     "code": "5500.0",
+     "share": 0.0032,
+     "label": ""
+    },
+    {
+     "code": "3900.0",
+     "share": 0.0031,
+     "label": ""
+    },
+    {
+     "code": "800.0",
+     "share": 0.003,
+     "label": ""
+    },
+    {
+     "code": "4300.0",
+     "share": 0.0029,
+     "label": ""
+    },
+    {
+     "code": "900.0",
+     "share": 0.0021,
+     "label": ""
+    },
+    {
+     "code": "1600.0",
+     "share": 0.002,
+     "label": ""
+    },
+    {
+     "code": "5100.0",
+     "share": 0.0019,
+     "label": ""
+    },
+    {
+     "code": "1200.0",
+     "share": 0.0019,
+     "label": ""
+    },
+    {
+     "code": "3200.0",
+     "share": 0.0017,
+     "label": ""
+    },
+    {
+     "code": "500.0",
+     "share": 0.0017,
+     "label": ""
+    },
+    {
+     "code": "600.0",
+     "share": 0.0017,
+     "label": ""
+    },
+    {
+     "code": "200.0",
+     "share": 0.0015,
+     "label": ""
+    },
+    {
+     "code": "4600.0",
+     "share": 0.0014,
+     "label": ""
+    },
+    {
+     "code": "1000.0",
+     "share": 0.0014,
+     "label": ""
+    },
+    {
+     "code": "35000.0",
+     "share": 0.0014,
+     "label": ""
+    },
+    {
+     "code": "1400.0",
+     "share": 0.0012,
+     "label": ""
+    },
+    {
+     "code": "5300.0",
+     "share": 0.0011,
+     "label": ""
+    }
+   ],
+   "missing_share": 0.8835
+  },
+  "MIGSP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "6.0",
+     "share": 0.8134,
+     "label": "California/CA"
+    },
+    {
+     "code": "303.0",
+     "share": 0.0109,
+     "label": "Mexico"
+    },
+    {
+     "code": "53.0",
+     "share": 0.0101,
+     "label": "Washington/WA"
+    },
+    {
+     "code": "48.0",
+     "share": 0.0092,
+     "label": "Texas/TX"
+    },
+    {
+     "code": "36.0",
+     "share": 0.0091,
+     "label": "New York/NY"
+    },
+    {
+     "code": "207.0",
+     "share": 0.0087,
+     "label": "China, Hong Kong, Macau And Paracel Islands"
+    },
+    {
+     "code": "12.0",
+     "share": 0.0066,
+     "label": "Florida/FL"
+    },
+    {
+     "code": "210.0",
+     "share": 0.0066,
+     "label": "India"
+    },
+    {
+     "code": "41.0",
+     "share": 0.0065,
+     "label": "Oregon/OR"
+    },
+    {
+     "code": "17.0",
+     "share": 0.0064,
+     "label": "Illinois/IL"
+    },
+    {
+     "code": "8.0",
+     "share": 0.0059,
+     "label": "Colorado/CO"
+    },
+    {
+     "code": "4.0",
+     "share": 0.0059,
+     "label": "Arizona/AZ"
+    },
+    {
+     "code": "32.0",
+     "share": 0.0056,
+     "label": "Nevada/NV"
+    },
+    {
+     "code": "301.0",
+     "share": 0.0041,
+     "label": "Canada"
+    },
+    {
+     "code": "51.0",
+     "share": 0.0036,
+     "label": "Virginia/VA"
+    },
+    {
+     "code": "25.0",
+     "share": 0.0035,
+     "label": "Massachusetts/MA"
+    },
+    {
+     "code": "215.0",
+     "share": 0.0034,
+     "label": "Japan"
+    },
+    {
+     "code": "42.0",
+     "share": 0.0034,
+     "label": "Pennsylvania/PA"
+    },
+    {
+     "code": "13.0",
+     "share": 0.0033,
+     "label": "Georgia/GA"
+    },
+    {
+     "code": "15.0",
+     "share": 0.0031,
+     "label": "Hawaii/HI"
+    },
+    {
+     "code": "37.0",
+     "share": 0.0031,
+     "label": "North Carolina/NC"
+    },
+    {
+     "code": "26.0",
+     "share": 0.0029,
+     "label": "Michigan/MI"
+    },
+    {
+     "code": "49.0",
+     "share": 0.0027,
+     "label": "Utah/UT"
+    },
+    {
+     "code": "39.0",
+     "share": 0.0024,
+     "label": "Ohio/OH"
+    },
+    {
+     "code": "34.0",
+     "share": 0.0022,
+     "label": "New Jersey/NJ"
+    },
+    {
+     "code": "217.0",
+     "share": 0.0021,
+     "label": "Korea"
+    },
+    {
+     "code": "251.0",
+     "share": 0.002,
+     "label": "Eastern Asia, Not Specified"
+    },
+    {
+     "code": "45.0",
+     "share": 0.0019,
+     "label": "South Carolina/SC"
+    },
+    {
+     "code": "24.0",
+     "share": 0.0018,
+     "label": "Maryland/MD"
+    },
+    {
+     "code": "233.0",
+     "share": 0.0017,
+     "label": "Philippines"
+    },
+    {
+     "code": "27.0",
+     "share": 0.0015,
+     "label": "Minnesota/MN"
+    },
+    {
+     "code": "16.0",
+     "share": 0.0014,
+     "label": "Idaho/ID"
+    },
+    {
+     "code": "138.0",
+     "share": 0.0014,
+     "label": "United Kingdom, Excluding England"
+    },
+    {
+     "code": "47.0",
+     "share": 0.0014,
+     "label": "Tennessee/TN"
+    },
+    {
+     "code": "110.0",
+     "share": 0.0013,
+     "label": "Germany"
+    },
+    {
+     "code": "11.0",
+     "share": 0.0013,
+     "label": "District of Columbia/DC"
+    },
+    {
+     "code": "240.0",
+     "share": 0.0013,
+     "label": "Taiwan"
+    },
+    {
+     "code": "29.0",
+     "share": 0.0013,
+     "label": "Missouri/MO"
+    },
+    {
+     "code": "55.0",
+     "share": 0.0012,
+     "label": "Wisconsin/WI"
+    },
+    {
+     "code": "20.0",
+     "share": 0.0012,
+     "label": "Kansas/KS"
+    },
+    {
+     "code": "555.0",
+     "share": 0.0011,
+     "label": "Other US Island Areas, Oceania, Not Specified, or At Sea"
+    },
+    {
+     "code": "364.0",
+     "share": 0.0011,
+     "label": "Colombia"
+    },
+    {
+     "code": "313.0",
+     "share": 0.0011,
+     "label": "Guatemala"
+    },
+    {
+     "code": "362.0",
+     "share": 0.0011,
+     "label": "Brazil"
+    },
+    {
+     "code": "9.0",
+     "share": 0.001,
+     "label": "Connecticut/CT"
+    },
+    {
+     "code": "253.0",
+     "share": 0.001,
+     "label": "South Central Asia or Asia, Not Specified"
+    },
+    {
+     "code": "200.0",
+     "share": 0.001,
+     "label": "Afghanistan"
+    },
+    {
+     "code": "109.0",
+     "share": 0.001,
+     "label": "France"
+    },
+    {
+     "code": "18.0",
+     "share": 0.001,
+     "label": "Indiana/IN"
+    },
+    {
+     "code": "252.0",
+     "share": 0.001,
+     "label": "Western Asia, Not Specified"
+    },
+    {
+     "code": "21.0",
+     "share": 0.001,
+     "label": "Kentucky/KY"
+    },
+    {
+     "code": "317.0",
+     "share": 0.001,
+     "label": "Central America, Not Specified"
+    },
+    {
+     "code": "134.0",
+     "share": 0.0009,
+     "label": "Spain"
+    },
+    {
+     "code": "243.0",
+     "share": 0.0009,
+     "label": "Turkey"
+    },
+    {
+     "code": "35.0",
+     "share": 0.0009,
+     "label": "New Mexico/NM"
+    },
+    {
+     "code": "245.0",
+     "share": 0.0009,
+     "label": "United Arab Emirates"
+    },
+    {
+     "code": "31.0",
+     "share": 0.0008,
+     "label": "Nebraska/NE"
+    },
+    {
+     "code": "247.0",
+     "share": 0.0008,
+     "label": "Vietnam"
+    },
+    {
+     "code": "114.0",
+     "share": 0.0008,
+     "label": "Western Europe or Other Europe, Not Specified"
+    },
+    {
+     "code": "164.0",
+     "share": 0.0007,
+     "label": "Ukraine"
+    }
+   ],
+   "missing_share": 0.8835
+  },
+  "POWPUMA": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "3700.0",
+     "share": 0.2672,
+     "label": ""
+    },
+    {
+     "code": "7300.0",
+     "share": 0.0914,
+     "label": ""
+    },
+    {
+     "code": "5900.0",
+     "share": 0.0861,
+     "label": ""
+    },
+    {
+     "code": "8500.0",
+     "share": 0.0613,
+     "label": ""
+    },
+    {
+     "code": "6500.0",
+     "share": 0.0469,
+     "label": ""
+    },
+    {
+     "code": "7100.0",
+     "share": 0.0462,
+     "label": ""
+    },
+    {
+     "code": "100.0",
+     "share": 0.0457,
+     "label": ""
+    },
+    {
+     "code": "6700.0",
+     "share": 0.0391,
+     "label": ""
+    },
+    {
+     "code": "7500.0",
+     "share": 0.0329,
+     "label": ""
+    },
+    {
+     "code": "8100.0",
+     "share": 0.0239,
+     "label": ""
+    },
+    {
+     "code": "1300.0",
+     "share": 0.0231,
+     "label": ""
+    },
+    {
+     "code": "11100.0",
+     "share": 0.0218,
+     "label": ""
+    },
+    {
+     "code": "1900.0",
+     "share": 0.0193,
+     "label": ""
+    },
+    {
+     "code": "2900.0",
+     "share": 0.0187,
+     "label": ""
+    },
+    {
+     "code": "7700.0",
+     "share": 0.0157,
+     "label": ""
+    },
+    {
+     "code": "9700.0",
+     "share": 0.0131,
+     "label": ""
+    },
+    {
+     "code": "8300.0",
+     "share": 0.012,
+     "label": ""
+    },
+    {
+     "code": "5304.0",
+     "share": 0.0114,
+     "label": ""
+    },
+    {
+     "code": "9900.0",
+     "share": 0.0112,
+     "label": ""
+    },
+    {
+     "code": "6100.0",
+     "share": 0.0109,
+     "label": ""
+    },
+    {
+     "code": "10700.0",
+     "share": 0.0094,
+     "label": ""
+    },
+    {
+     "code": "9500.0",
+     "share": 0.0085,
+     "label": ""
+    },
+    {
+     "code": "8700.0",
+     "share": 0.0076,
+     "label": ""
+    },
+    {
+     "code": "4100.0",
+     "share": 0.0069,
+     "label": ""
+    },
+    {
+     "code": "7900.0",
+     "share": 0.0067,
+     "label": ""
+    },
+    {
+     "code": "11300.0",
+     "share": 0.0067,
+     "label": ""
+    },
+    {
+     "code": "700.0",
+     "share": 0.0052,
+     "label": ""
+    },
+    {
+     "code": "4700.0",
+     "share": 0.0047,
+     "label": ""
+    },
+    {
+     "code": "5500.0",
+     "share": 0.0044,
+     "label": ""
+    },
+    {
+     "code": "8900.0",
+     "share": 0.0042,
+     "label": ""
+    },
+    {
+     "code": "300.0",
+     "share": 0.0042,
+     "label": ""
+    },
+    {
+     "code": "2300.0",
+     "share": 0.0038,
+     "label": ""
+    },
+    {
+     "code": "1700.0",
+     "share": 0.0036,
+     "label": ""
+    },
+    {
+     "code": "10100.0",
+     "share": 0.0033,
+     "label": ""
+    },
+    {
+     "code": "3100.0",
+     "share": 0.0033,
+     "label": ""
+    },
+    {
+     "code": "1500.0",
+     "share": 0.0031,
+     "label": ""
+    },
+    {
+     "code": "3300.0",
+     "share": 0.0029,
+     "label": ""
+    },
+    {
+     "code": "1100.0",
+     "share": 0.0029,
+     "label": ""
+    },
+    {
+     "code": "2500.0",
+     "share": 0.0028,
+     "label": ""
+    },
+    {
+     "code": "3900.0",
+     "share": 0.0027,
+     "label": ""
+    },
+    {
+     "code": "5700.0",
+     "share": 0.0023,
+     "label": ""
+    },
+    {
+     "code": "1.0",
+     "share": 0.0006,
+     "label": "Did not work in the United States or in Puerto Rico"
+    },
+    {
+     "code": "400.0",
+     "share": 0.0002,
+     "label": ""
+    },
+    {
+     "code": "490.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "2400.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "790.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "23300.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "1000.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "4600.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "600.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "900.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "500.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "1400.0",
+     "share": 0.0001,
+     "label": ""
+    },
+    {
+     "code": "590.0",
+     "share": 0.0,
+     "label": ""
+    },
+    {
+     "code": "3200.0",
+     "share": 0.0,
+     "label": ""
+    },
+    {
+     "code": "2000.0",
+     "share": 0.0,
+     "label": ""
+    },
+    {
+     "code": "800.0",
+     "share": 0.0,
+     "label": ""
+    },
+    {
+     "code": "2100.0",
+     "share": 0.0,
+     "label": ""
+    },
+    {
+     "code": "5990.0",
+     "share": 0.0,
+     "label": ""
+    },
+    {
+     "code": "1600.0",
+     "share": 0.0,
+     "label": ""
+    }
+   ],
+   "missing_share": 0.4565
+  },
+  "POWSP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "6.0",
+     "share": 0.9961,
+     "label": "California/CA"
+    },
+    {
+     "code": "32.0",
+     "share": 0.0005,
+     "label": "Nevada/NV"
+    },
+    {
+     "code": "4.0",
+     "share": 0.0003,
+     "label": "Arizona/AZ"
+    },
+    {
+     "code": "48.0",
+     "share": 0.0003,
+     "label": "Texas/TX"
+    },
+    {
+     "code": "254.0",
+     "share": 0.0002,
+     "label": "Asia"
+    },
+    {
+     "code": "36.0",
+     "share": 0.0002,
+     "label": "New York/NY"
+    },
+    {
+     "code": "17.0",
+     "share": 0.0002,
+     "label": "Illinois/IL"
+    },
+    {
+     "code": "53.0",
+     "share": 0.0001,
+     "label": "Washington/WA"
+    },
+    {
+     "code": "12.0",
+     "share": 0.0001,
+     "label": "Florida/FL"
+    },
+    {
+     "code": "41.0",
+     "share": 0.0001,
+     "label": "Oregon/OR"
+    },
+    {
+     "code": "399.0",
+     "share": 0.0001,
+     "label": "Americas, Not Specified"
+    },
+    {
+     "code": "166.0",
+     "share": 0.0001,
+     "label": "Europe"
+    },
+    {
+     "code": "303.0",
+     "share": 0.0001,
+     "label": "Mexico"
+    },
+    {
+     "code": "18.0",
+     "share": 0.0001,
+     "label": "Indiana/IN"
+    },
+    {
+     "code": "8.0",
+     "share": 0.0001,
+     "label": "Colorado/CO"
+    },
+    {
+     "code": "34.0",
+     "share": 0.0001,
+     "label": "New Jersey/NJ"
+    },
+    {
+     "code": "19.0",
+     "share": 0.0001,
+     "label": "Iowa/IA"
+    },
+    {
+     "code": "16.0",
+     "share": 0.0001,
+     "label": "Idaho/ID"
+    },
+    {
+     "code": "51.0",
+     "share": 0.0001,
+     "label": "Virginia/VA"
+    },
+    {
+     "code": "26.0",
+     "share": 0.0001,
+     "label": "Michigan/MI"
+    },
+    {
+     "code": "15.0",
+     "share": 0.0001,
+     "label": "Hawaii/HI"
+    },
+    {
+     "code": "13.0",
+     "share": 0.0001,
+     "label": "Georgia/GA"
+    },
+    {
+     "code": "555.0",
+     "share": 0.0001,
+     "label": "Other US Island Areas Not Specified, Africa, Oceania, at Sea, or Abroad, Not Specified"
+    },
+    {
+     "code": "25.0",
+     "share": 0.0,
+     "label": "Massachusetts/MA"
+    },
+    {
+     "code": "39.0",
+     "share": 0.0,
+     "label": "Ohio/OH"
+    },
+    {
+     "code": "29.0",
+     "share": 0.0,
+     "label": "Missouri/MO"
+    },
+    {
+     "code": "40.0",
+     "share": 0.0,
+     "label": "Oklahoma/OK"
+    },
+    {
+     "code": "27.0",
+     "share": 0.0,
+     "label": "Minnesota/MN"
+    },
+    {
+     "code": "42.0",
+     "share": 0.0,
+     "label": "Pennsylvania/PA"
+    },
+    {
+     "code": "49.0",
+     "share": 0.0,
+     "label": "Utah/UT"
+    },
+    {
+     "code": "2.0",
+     "share": 0.0,
+     "label": "Alaska/AK"
+    },
+    {
+     "code": "24.0",
+     "share": 0.0,
+     "label": "Maryland/MD"
+    },
+    {
+     "code": "35.0",
+     "share": 0.0,
+     "label": "New Mexico/NM"
+    },
+    {
+     "code": "11.0",
+     "share": 0.0,
+     "label": "District of Columbia/DC"
+    },
+    {
+     "code": "55.0",
+     "share": 0.0,
+     "label": "Wisconsin/WI"
+    },
+    {
+     "code": "22.0",
+     "share": 0.0,
+     "label": "Louisiana/LA"
+    },
+    {
+     "code": "47.0",
+     "share": 0.0,
+     "label": "Tennessee/TN"
+    },
+    {
+     "code": "46.0",
+     "share": 0.0,
+     "label": "South Dakota/SD"
+    },
+    {
+     "code": "45.0",
+     "share": 0.0,
+     "label": "South Carolina/SC"
+    },
+    {
+     "code": "37.0",
+     "share": 0.0,
+     "label": "North Carolina/NC"
+    },
+    {
+     "code": "56.0",
+     "share": 0.0,
+     "label": "Wyoming/WY"
+    },
+    {
+     "code": "30.0",
+     "share": 0.0,
+     "label": "Montana/MT"
+    },
+    {
+     "code": "1.0",
+     "share": 0.0,
+     "label": "Alabama/AL"
+    },
+    {
+     "code": "9.0",
+     "share": 0.0,
+     "label": "Connecticut/CT"
+    },
+    {
+     "code": "5.0",
+     "share": 0.0,
+     "label": "Arkansas/AR"
+    },
+    {
+     "code": "28.0",
+     "share": 0.0,
+     "label": "Mississippi/MS"
+    },
+    {
+     "code": "44.0",
+     "share": 0.0,
+     "label": "Rhode Island/RI"
+    },
+    {
+     "code": "50.0",
+     "share": 0.0,
+     "label": "Vermont/VT"
+    },
+    {
+     "code": "20.0",
+     "share": 0.0,
+     "label": "Kansas/KS"
+    },
+    {
+     "code": "38.0",
+     "share": 0.0,
+     "label": "North Dakota/ND"
+    }
+   ],
+   "missing_share": 0.4565
+  },
+  "POBP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "6",
+     "share": 0.4875,
+     "label": "California/CA"
+    },
+    {
+     "code": "303",
+     "share": 0.1047,
+     "label": "Mexico"
+    },
+    {
+     "code": "233",
+     "share": 0.0302,
+     "label": "Philippines"
+    },
+    {
+     "code": "207",
+     "share": 0.0233,
+     "label": "China"
+    },
+    {
+     "code": "36",
+     "share": 0.0197,
+     "label": "New York/NY"
+    },
+    {
+     "code": "247",
+     "share": 0.0186,
+     "label": "Vietnam"
+    },
+    {
+     "code": "210",
+     "share": 0.0168,
+     "label": "India"
+    },
+    {
+     "code": "48",
+     "share": 0.0135,
+     "label": "Texas/TX"
+    },
+    {
+     "code": "17",
+     "share": 0.0133,
+     "label": "Illinois/IL"
+    },
+    {
+     "code": "312",
+     "share": 0.0113,
+     "label": "El Salvador"
+    },
+    {
+     "code": "217",
+     "share": 0.011,
+     "label": "Korea"
+    },
+    {
+     "code": "42",
+     "share": 0.0091,
+     "label": "Pennsylvania/PA"
+    },
+    {
+     "code": "39",
+     "share": 0.0083,
+     "label": "Ohio/OH"
+    },
+    {
+     "code": "26",
+     "share": 0.0082,
+     "label": "Michigan/MI"
+    },
+    {
+     "code": "313",
+     "share": 0.0076,
+     "label": "Guatemala"
+    },
+    {
+     "code": "53",
+     "share": 0.0071,
+     "label": "Washington/WA"
+    },
+    {
+     "code": "34",
+     "share": 0.0066,
+     "label": "New Jersey/NJ"
+    },
+    {
+     "code": "240",
+     "share": 0.0065,
+     "label": "Taiwan"
+    },
+    {
+     "code": "25",
+     "share": 0.0063,
+     "label": "Massachusetts/MA"
+    },
+    {
+     "code": "212",
+     "share": 0.006,
+     "label": "Iran"
+    },
+    {
+     "code": "4",
+     "share": 0.0055,
+     "label": "Arizona/AZ"
+    },
+    {
+     "code": "301",
+     "share": 0.005,
+     "label": "Canada"
+    },
+    {
+     "code": "41",
+     "share": 0.0049,
+     "label": "Oregon/OR"
+    },
+    {
+     "code": "12",
+     "share": 0.0049,
+     "label": "Florida/FL"
+    },
+    {
+     "code": "27",
+     "share": 0.0048,
+     "label": "Minnesota/MN"
+    },
+    {
+     "code": "8",
+     "share": 0.0047,
+     "label": "Colorado/CO"
+    },
+    {
+     "code": "29",
+     "share": 0.0043,
+     "label": "Missouri/MO"
+    },
+    {
+     "code": "215",
+     "share": 0.0042,
+     "label": "Japan"
+    },
+    {
+     "code": "15",
+     "share": 0.0041,
+     "label": "Hawaii/HI"
+    },
+    {
+     "code": "18",
+     "share": 0.004,
+     "label": "Indiana/IN"
+    },
+    {
+     "code": "110",
+     "share": 0.0038,
+     "label": "Germany"
+    },
+    {
+     "code": "209",
+     "share": 0.0038,
+     "label": "Hong Kong"
+    },
+    {
+     "code": "55",
+     "share": 0.0037,
+     "label": "Wisconsin/WI"
+    },
+    {
+     "code": "51",
+     "share": 0.0034,
+     "label": "Virginia/VA"
+    },
+    {
+     "code": "22",
+     "share": 0.0034,
+     "label": "Louisiana/LA"
+    },
+    {
+     "code": "40",
+     "share": 0.0032,
+     "label": "Oklahoma/OK"
+    },
+    {
+     "code": "19",
+     "share": 0.003,
+     "label": "Iowa/IA"
+    },
+    {
+     "code": "24",
+     "share": 0.0028,
+     "label": "Maryland/MD"
+    },
+    {
+     "code": "20",
+     "share": 0.0028,
+     "label": "Kansas/KS"
+    },
+    {
+     "code": "9",
+     "share": 0.0027,
+     "label": "Connecticut/CT"
+    },
+    {
+     "code": "13",
+     "share": 0.0026,
+     "label": "Georgia/GA"
+    },
+    {
+     "code": "49",
+     "share": 0.0025,
+     "label": "Utah/UT"
+    },
+    {
+     "code": "242",
+     "share": 0.0025,
+     "label": "Thailand"
+    },
+    {
+     "code": "370",
+     "share": 0.0024,
+     "label": "Peru"
+    },
+    {
+     "code": "35",
+     "share": 0.0024,
+     "label": "New Mexico/NM"
+    },
+    {
+     "code": "37",
+     "share": 0.0023,
+     "label": "North Carolina/NC"
+    },
+    {
+     "code": "139",
+     "share": 0.0022,
+     "label": "England"
+    },
+    {
+     "code": "32",
+     "share": 0.0022,
+     "label": "Nevada/NV"
+    },
+    {
+     "code": "31",
+     "share": 0.0022,
+     "label": "Nebraska/NE"
+    },
+    {
+     "code": "138",
+     "share": 0.0021,
+     "label": "United Kingdom, Not Specified"
+    },
+    {
+     "code": "163",
+     "share": 0.0021,
+     "label": "Russia"
+    },
+    {
+     "code": "5",
+     "share": 0.0021,
+     "label": "Arkansas/AR"
+    },
+    {
+     "code": "47",
+     "share": 0.0019,
+     "label": "Tennessee/TN"
+    },
+    {
+     "code": "1",
+     "share": 0.0019,
+     "label": "Alabama/AL"
+    },
+    {
+     "code": "158",
+     "share": 0.0019,
+     "label": "Armenia"
+    },
+    {
+     "code": "364",
+     "share": 0.0018,
+     "label": "Colombia"
+    },
+    {
+     "code": "11",
+     "share": 0.0018,
+     "label": "District of Columbia/DC"
+    },
+    {
+     "code": "315",
+     "share": 0.0018,
+     "label": "Nicaragua"
+    },
+    {
+     "code": "164",
+     "share": 0.0018,
+     "label": "Ukraine"
+    },
+    {
+     "code": "206",
+     "share": 0.0017,
+     "label": "Cambodia"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "ANC1P": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "999",
+     "share": 0.1833,
+     "label": "Not reported"
+    },
+    {
+     "code": "210",
+     "share": 0.1501,
+     "label": "Mexican"
+    },
+    {
+     "code": "22",
+     "share": 0.0516,
+     "label": "English"
+    },
+    {
+     "code": "32",
+     "share": 0.0508,
+     "label": "German"
+    },
+    {
+     "code": "706",
+     "share": 0.0398,
+     "label": "Chinese"
+    },
+    {
+     "code": "50",
+     "share": 0.0377,
+     "label": "Irish"
+    },
+    {
+     "code": "720",
+     "share": 0.0332,
+     "label": "Filipino"
+    },
+    {
+     "code": "902",
+     "share": 0.0281,
+     "label": "African American"
+    },
+    {
+     "code": "51",
+     "share": 0.0272,
+     "label": "Italian"
+    },
+    {
+     "code": "924",
+     "share": 0.0252,
+     "label": "White"
+    },
+    {
+     "code": "211",
+     "share": 0.0207,
+     "label": "Mexican American"
+    },
+    {
+     "code": "939",
+     "share": 0.0181,
+     "label": "American"
+    },
+    {
+     "code": "290",
+     "share": 0.0179,
+     "label": "Hispanic"
+    },
+    {
+     "code": "615",
+     "share": 0.0169,
+     "label": "Asian Indian"
+    },
+    {
+     "code": "785",
+     "share": 0.0168,
+     "label": "Vietnamese"
+    },
+    {
+     "code": "195",
+     "share": 0.0132,
+     "label": "European"
+    },
+    {
+     "code": "996",
+     "share": 0.013,
+     "label": "Uncodable entries"
+    },
+    {
+     "code": "750",
+     "share": 0.0126,
+     "label": "Korean"
+    },
+    {
+     "code": "226",
+     "share": 0.0107,
+     "label": "Salvadoran"
+    },
+    {
+     "code": "740",
+     "share": 0.0092,
+     "label": "Japanese"
+    },
+    {
+     "code": "88",
+     "share": 0.0083,
+     "label": "Scottish"
+    },
+    {
+     "code": "26",
+     "share": 0.0082,
+     "label": "French"
+    },
+    {
+     "code": "142",
+     "share": 0.0079,
+     "label": "Polish"
+    },
+    {
+     "code": "291",
+     "share": 0.0073,
+     "label": "Spanish"
+    },
+    {
+     "code": "222",
+     "share": 0.0069,
+     "label": "Guatemalan"
+    },
+    {
+     "code": "212",
+     "share": 0.0067,
+     "label": "Mexicano"
+    },
+    {
+     "code": "148",
+     "share": 0.0061,
+     "label": "Russian"
+    },
+    {
+     "code": "82",
+     "share": 0.0061,
+     "label": "Norwegian"
+    },
+    {
+     "code": "795",
+     "share": 0.0058,
+     "label": "Asian"
+    },
+    {
+     "code": "903",
+     "share": 0.0058,
+     "label": "Black"
+    },
+    {
+     "code": "84",
+     "share": 0.0056,
+     "label": "Portuguese"
+    },
+    {
+     "code": "89",
+     "share": 0.0055,
+     "label": "Swedish"
+    },
+    {
+     "code": "431",
+     "share": 0.005,
+     "label": "Armenian"
+    },
+    {
+     "code": "416",
+     "share": 0.005,
+     "label": "Iranian"
+    },
+    {
+     "code": "782",
+     "share": 0.0049,
+     "label": "Taiwanese"
+    },
+    {
+     "code": "998",
+     "share": 0.0049,
+     "label": "Other responses"
+    },
+    {
+     "code": "218",
+     "share": 0.0048,
+     "label": "Mexican State"
+    },
+    {
+     "code": "21",
+     "share": 0.0047,
+     "label": "Dutch"
+    },
+    {
+     "code": "87",
+     "share": 0.0037,
+     "label": "Scotch Irish"
+    },
+    {
+     "code": "252",
+     "share": 0.0035,
+     "label": "Latino"
+    },
+    {
+     "code": "920",
+     "share": 0.0032,
+     "label": "American Indian"
+    },
+    {
+     "code": "995",
+     "share": 0.0029,
+     "label": "Mixture"
+    },
+    {
+     "code": "190",
+     "share": 0.0029,
+     "label": "Eastern European"
+    },
+    {
+     "code": "11",
+     "share": 0.0028,
+     "label": "British"
+    },
+    {
+     "code": "917",
+     "share": 0.0028,
+     "label": "Native American"
+    },
+    {
+     "code": "46",
+     "share": 0.0026,
+     "label": "Greek"
+    },
+    {
+     "code": "94",
+     "share": 0.0026,
+     "label": "Irish Scotch"
+    },
+    {
+     "code": "171",
+     "share": 0.0026,
+     "label": "Ukrainian"
+    },
+    {
+     "code": "261",
+     "share": 0.0025,
+     "label": "Puerto Rican"
+    },
+    {
+     "code": "20",
+     "share": 0.0025,
+     "label": "Danish"
+    },
+    {
+     "code": "200",
+     "share": 0.0024,
+     "label": "Spaniard"
+    },
+    {
+     "code": "599",
+     "share": 0.0023,
+     "label": "African"
+    },
+    {
+     "code": "703",
+     "share": 0.0023,
+     "label": "Cambodian"
+    },
+    {
+     "code": "237",
+     "share": 0.002,
+     "label": "Peruvian"
+    },
+    {
+     "code": "935",
+     "share": 0.0018,
+     "label": "French Canadian"
+    },
+    {
+     "code": "91",
+     "share": 0.0018,
+     "label": "Swiss"
+    },
+    {
+     "code": "125",
+     "share": 0.0018,
+     "label": "Hungarian"
+    },
+    {
+     "code": "97",
+     "share": 0.0018,
+     "label": "Welsh"
+    },
+    {
+     "code": "215",
+     "share": 0.0017,
+     "label": "Mexican American Indian"
+    },
+    {
+     "code": "98",
+     "share": 0.0017,
+     "label": "Scandinavian"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "ANC2P": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "999",
+     "share": 0.7897,
+     "label": "Not reported"
+    },
+    {
+     "code": "50",
+     "share": 0.0264,
+     "label": "Irish"
+    },
+    {
+     "code": "32",
+     "share": 0.0262,
+     "label": "German"
+    },
+    {
+     "code": "22",
+     "share": 0.0243,
+     "label": "English"
+    },
+    {
+     "code": "51",
+     "share": 0.0092,
+     "label": "Italian"
+    },
+    {
+     "code": "26",
+     "share": 0.0074,
+     "label": "French"
+    },
+    {
+     "code": "210",
+     "share": 0.0071,
+     "label": "Mexican"
+    },
+    {
+     "code": "88",
+     "share": 0.0062,
+     "label": "Scottish"
+    },
+    {
+     "code": "939",
+     "share": 0.0056,
+     "label": "American"
+    },
+    {
+     "code": "142",
+     "share": 0.005,
+     "label": "Polish"
+    },
+    {
+     "code": "89",
+     "share": 0.0038,
+     "label": "Swedish"
+    },
+    {
+     "code": "291",
+     "share": 0.0036,
+     "label": "Spanish"
+    },
+    {
+     "code": "82",
+     "share": 0.0034,
+     "label": "Norwegian"
+    },
+    {
+     "code": "720",
+     "share": 0.0034,
+     "label": "Filipino"
+    },
+    {
+     "code": "924",
+     "share": 0.0032,
+     "label": "White"
+    },
+    {
+     "code": "706",
+     "share": 0.0031,
+     "label": "Chinese"
+    },
+    {
+     "code": "21",
+     "share": 0.0029,
+     "label": "Dutch"
+    },
+    {
+     "code": "84",
+     "share": 0.0029,
+     "label": "Portuguese"
+    },
+    {
+     "code": "148",
+     "share": 0.0026,
+     "label": "Russian"
+    },
+    {
+     "code": "94",
+     "share": 0.0025,
+     "label": "Irish Scotch"
+    },
+    {
+     "code": "195",
+     "share": 0.0024,
+     "label": "European"
+    },
+    {
+     "code": "97",
+     "share": 0.0023,
+     "label": "Welsh"
+    },
+    {
+     "code": "917",
+     "share": 0.0022,
+     "label": "Native American"
+    },
+    {
+     "code": "920",
+     "share": 0.0021,
+     "label": "American Indian"
+    },
+    {
+     "code": "995",
+     "share": 0.002,
+     "label": "Mixture"
+    },
+    {
+     "code": "998",
+     "share": 0.0018,
+     "label": "Other responses"
+    },
+    {
+     "code": "740",
+     "share": 0.0018,
+     "label": "Japanese"
+    },
+    {
+     "code": "226",
+     "share": 0.0018,
+     "label": "Salvadoran"
+    },
+    {
+     "code": "87",
+     "share": 0.0018,
+     "label": "Scotch Irish"
+    },
+    {
+     "code": "902",
+     "share": 0.0016,
+     "label": "African American"
+    },
+    {
+     "code": "290",
+     "share": 0.0016,
+     "label": "Hispanic"
+    },
+    {
+     "code": "20",
+     "share": 0.0015,
+     "label": "Danish"
+    },
+    {
+     "code": "125",
+     "share": 0.0013,
+     "label": "Hungarian"
+    },
+    {
+     "code": "785",
+     "share": 0.0013,
+     "label": "Vietnamese"
+    },
+    {
+     "code": "200",
+     "share": 0.0012,
+     "label": "Spaniard"
+    },
+    {
+     "code": "11",
+     "share": 0.0011,
+     "label": "British"
+    },
+    {
+     "code": "261",
+     "share": 0.0011,
+     "label": "Puerto Rican"
+    },
+    {
+     "code": "91",
+     "share": 0.0011,
+     "label": "Swiss"
+    },
+    {
+     "code": "171",
+     "share": 0.0011,
+     "label": "Ukrainian"
+    },
+    {
+     "code": "98",
+     "share": 0.001,
+     "label": "Scandinavian"
+    },
+    {
+     "code": "222",
+     "share": 0.001,
+     "label": "Guatemalan"
+    },
+    {
+     "code": "46",
+     "share": 0.0009,
+     "label": "Greek"
+    },
+    {
+     "code": "3",
+     "share": 0.0009,
+     "label": "Austrian"
+    },
+    {
+     "code": "935",
+     "share": 0.0009,
+     "label": "French Canadian"
+    },
+    {
+     "code": "111",
+     "share": 0.0008,
+     "label": "Czech"
+    },
+    {
+     "code": "252",
+     "share": 0.0007,
+     "label": "Latino"
+    },
+    {
+     "code": "215",
+     "share": 0.0007,
+     "label": "Mexican American Indian"
+    },
+    {
+     "code": "750",
+     "share": 0.0006,
+     "label": "Korean"
+    },
+    {
+     "code": "211",
+     "share": 0.0006,
+     "label": "Mexican American"
+    },
+    {
+     "code": "190",
+     "share": 0.0006,
+     "label": "Eastern European"
+    },
+    {
+     "code": "129",
+     "share": 0.0006,
+     "label": "Lithuanian"
+    },
+    {
+     "code": "903",
+     "share": 0.0006,
+     "label": "Black"
+    },
+    {
+     "code": "24",
+     "share": 0.0006,
+     "label": "Finnish"
+    },
+    {
+     "code": "919",
+     "share": 0.0006,
+     "label": "Cherokee"
+    },
+    {
+     "code": "795",
+     "share": 0.0005,
+     "label": "Asian"
+    },
+    {
+     "code": "425",
+     "share": 0.0005,
+     "label": "Lebanese"
+    },
+    {
+     "code": "615",
+     "share": 0.0005,
+     "label": "Asian Indian"
+    },
+    {
+     "code": "271",
+     "share": 0.0005,
+     "label": "Cuban"
+    },
+    {
+     "code": "730",
+     "share": 0.0005,
+     "label": "Indonesian"
+    },
+    {
+     "code": "431",
+     "share": 0.0005,
+     "label": "Armenian"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "LANP": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1200.0",
+     "share": 0.5803,
+     "label": "Spanish"
+    },
+    {
+     "code": "2920.0",
+     "share": 0.0505,
+     "label": "Tagalog"
+    },
+    {
+     "code": "1970.0",
+     "share": 0.0493,
+     "label": "Chinese"
+    },
+    {
+     "code": "1960.0",
+     "share": 0.0442,
+     "label": "Vietnamese"
+    },
+    {
+     "code": "2575.0",
+     "share": 0.027,
+     "label": "Korean"
+    },
+    {
+     "code": "2000.0",
+     "share": 0.0228,
+     "label": "Mandarin"
+    },
+    {
+     "code": "2050.0",
+     "share": 0.0215,
+     "label": "Cantonese"
+    },
+    {
+     "code": "1350.0",
+     "share": 0.0136,
+     "label": "Hindi"
+    },
+    {
+     "code": "1290.0",
+     "share": 0.0124,
+     "label": "Farsi"
+    },
+    {
+     "code": "2910.0",
+     "share": 0.012,
+     "label": "Filipino"
+    },
+    {
+     "code": "4500.0",
+     "share": 0.0118,
+     "label": "Arabic"
+    },
+    {
+     "code": "1288.0",
+     "share": 0.011,
+     "label": "Armenian"
+    },
+    {
+     "code": "1250.0",
+     "share": 0.0101,
+     "label": "Russian"
+    },
+    {
+     "code": "1420.0",
+     "share": 0.0095,
+     "label": "Punjabi"
+    },
+    {
+     "code": "2560.0",
+     "share": 0.0093,
+     "label": "Japanese"
+    },
+    {
+     "code": "1170.0",
+     "share": 0.0082,
+     "label": "French"
+    },
+    {
+     "code": "1110.0",
+     "share": 0.0067,
+     "label": "German"
+    },
+    {
+     "code": "1210.0",
+     "share": 0.0066,
+     "label": "Portuguese"
+    },
+    {
+     "code": "1730.0",
+     "share": 0.0056,
+     "label": "Telugu"
+    },
+    {
+     "code": "2535.0",
+     "share": 0.0049,
+     "label": "Hmong"
+    },
+    {
+     "code": "1900.0",
+     "share": 0.0048,
+     "label": "Khmer"
+    },
+    {
+     "code": "1450.0",
+     "share": 0.0043,
+     "label": "Gujarati"
+    },
+    {
+     "code": "1155.0",
+     "share": 0.0041,
+     "label": "Italian"
+    },
+    {
+     "code": "2430.0",
+     "share": 0.004,
+     "label": "Thai"
+    },
+    {
+     "code": "1765.0",
+     "share": 0.004,
+     "label": "Tamil"
+    },
+    {
+     "code": "1360.0",
+     "share": 0.0039,
+     "label": "Urdu"
+    },
+    {
+     "code": "2030.0",
+     "share": 0.0028,
+     "label": "Min Nan Chinese"
+    },
+    {
+     "code": "4545.0",
+     "share": 0.0027,
+     "label": "Hebrew"
+    },
+    {
+     "code": "1380.0",
+     "share": 0.0026,
+     "label": "Bengali"
+    },
+    {
+     "code": "2475.0",
+     "share": 0.0023,
+     "label": "Lao"
+    },
+    {
+     "code": "1440.0",
+     "share": 0.0021,
+     "label": "Marathi"
+    },
+    {
+     "code": "2770.0",
+     "share": 0.002,
+     "label": "Indonesian"
+    },
+    {
+     "code": "1260.0",
+     "share": 0.0019,
+     "label": "Ukrainian"
+    },
+    {
+     "code": "1220.0",
+     "share": 0.0019,
+     "label": "Romanian"
+    },
+    {
+     "code": "2160.0",
+     "share": 0.0019,
+     "label": "Burmese"
+    },
+    {
+     "code": "1737.0",
+     "share": 0.0017,
+     "label": "Kannada"
+    },
+    {
+     "code": "1270.0",
+     "share": 0.0017,
+     "label": "Polish"
+    },
+    {
+     "code": "1235.0",
+     "share": 0.0017,
+     "label": "Greek"
+    },
+    {
+     "code": "3150.0",
+     "share": 0.0017,
+     "label": "Ilocano"
+    },
+    {
+     "code": "2950.0",
+     "share": 0.0016,
+     "label": "Cebuano"
+    },
+    {
+     "code": "1675.0",
+     "share": 0.0016,
+     "label": "Turkish"
+    },
+    {
+     "code": "1750.0",
+     "share": 0.0013,
+     "label": "Malayalam"
+    },
+    {
+     "code": "1132.0",
+     "share": 0.0013,
+     "label": "Dutch"
+    },
+    {
+     "code": "1500.0",
+     "share": 0.0012,
+     "label": "Nepali"
+    },
+    {
+     "code": "4590.0",
+     "share": 0.001,
+     "label": "Amharic"
+    },
+    {
+     "code": "5150.0",
+     "share": 0.001,
+     "label": "Swahili"
+    },
+    {
+     "code": "1292.0",
+     "share": 0.0009,
+     "label": "Dari"
+    },
+    {
+     "code": "7300.0",
+     "share": 0.0009,
+     "label": "Other Central and South American languages"
+    },
+    {
+     "code": "4560.0",
+     "share": 0.0009,
+     "label": "Assyrian Neo-Aramaic"
+    },
+    {
+     "code": "3420.0",
+     "share": 0.0009,
+     "label": "Samoan"
+    },
+    {
+     "code": "2525.0",
+     "share": 0.0008,
+     "label": "Iu Mien"
+    },
+    {
+     "code": "1582.0",
+     "share": 0.0008,
+     "label": "Hungarian"
+    },
+    {
+     "code": "3190.0",
+     "share": 0.0008,
+     "label": "Other Philippine languages"
+    },
+    {
+     "code": "1140.0",
+     "share": 0.0007,
+     "label": "Swedish"
+    },
+    {
+     "code": "1278.0",
+     "share": 0.0007,
+     "label": "Serbian"
+    },
+    {
+     "code": "1327.0",
+     "share": 0.0007,
+     "label": "Pashto"
+    },
+    {
+     "code": "3500.0",
+     "share": 0.0006,
+     "label": "Tongan"
+    },
+    {
+     "code": "6370.0",
+     "share": 0.0006,
+     "label": "Igbo"
+    },
+    {
+     "code": "1055.0",
+     "share": 0.0005,
+     "label": "Haitian"
+    },
+    {
+     "code": "1277.0",
+     "share": 0.0005,
+     "label": "Croatian"
+    }
+   ],
+   "missing_share": 0.5744
+  },
+  "RAC2P": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.4317,
+     "label": "White alone"
+    },
+    {
+     "code": "67",
+     "share": 0.1634,
+     "label": "Some Other Race alone"
+    },
+    {
+     "code": "68",
+     "share": 0.1598,
+     "label": "Two or More Races"
+    },
+    {
+     "code": "2",
+     "share": 0.0477,
+     "label": "Black or African American alone"
+    },
+    {
+     "code": "43",
+     "share": 0.0475,
+     "label": "Chinese, except Taiwanese, alone"
+    },
+    {
+     "code": "45",
+     "share": 0.0401,
+     "label": "Filipino alone"
+    },
+    {
+     "code": "38",
+     "share": 0.0221,
+     "label": "Asian Indian alone"
+    },
+    {
+     "code": "57",
+     "share": 0.021,
+     "label": "Vietnamese alone"
+    },
+    {
+     "code": "49",
+     "share": 0.0143,
+     "label": "Korean alone"
+    },
+    {
+     "code": "48",
+     "share": 0.0083,
+     "label": "Japanese alone"
+    },
+    {
+     "code": "59",
+     "share": 0.0054,
+     "label": "All combinations of Asian races only"
+    },
+    {
+     "code": "16",
+     "share": 0.0048,
+     "label": "Mexican American Indian alone"
+    },
+    {
+     "code": "44",
+     "share": 0.0039,
+     "label": "Taiwanese alone"
+    },
+    {
+     "code": "58",
+     "share": 0.0029,
+     "label": "Other Asian alone"
+    },
+    {
+     "code": "42",
+     "share": 0.0025,
+     "label": "Cambodian alone"
+    },
+    {
+     "code": "28",
+     "share": 0.0024,
+     "label": "All other specified American Indian tribe combinations"
+    },
+    {
+     "code": "27",
+     "share": 0.0024,
+     "label": "Other specified American Indian tribes alone"
+    },
+    {
+     "code": "46",
+     "share": 0.0024,
+     "label": "Hmong alone"
+    },
+    {
+     "code": "37",
+     "share": 0.0021,
+     "label": "American Indian and Alaska Native, not specified"
+    },
+    {
+     "code": "54",
+     "share": 0.0018,
+     "label": "Pakistani alone"
+    },
+    {
+     "code": "56",
+     "share": 0.0017,
+     "label": "Thai alone"
+    },
+    {
+     "code": "50",
+     "share": 0.0012,
+     "label": "Laotian alone"
+    },
+    {
+     "code": "47",
+     "share": 0.0009,
+     "label": "Indonesian alone"
+    },
+    {
+     "code": "65",
+     "share": 0.0008,
+     "label": "Fijian alone"
+    },
+    {
+     "code": "29",
+     "share": 0.0008,
+     "label": "American Indian, tribe not specified"
+    },
+    {
+     "code": "61",
+     "share": 0.0007,
+     "label": "Samoan alone"
+    },
+    {
+     "code": "41",
+     "share": 0.0006,
+     "label": "Burmese alone"
+    },
+    {
+     "code": "66",
+     "share": 0.0006,
+     "label": "Other Native Hawaiian and Other Pacific Islander"
+    },
+    {
+     "code": "60",
+     "share": 0.0006,
+     "label": "Native Hawaiian alone"
+    },
+    {
+     "code": "5",
+     "share": 0.0006,
+     "label": "Cherokee alone"
+    },
+    {
+     "code": "36",
+     "share": 0.0005,
+     "label": "Other American Indian and Alaska Native specified"
+    },
+    {
+     "code": "39",
+     "share": 0.0005,
+     "label": "Bangladeshi alone"
+    },
+    {
+     "code": "53",
+     "share": 0.0005,
+     "label": "Nepalese alone"
+    },
+    {
+     "code": "63",
+     "share": 0.0005,
+     "label": "Chamorro alone"
+    },
+    {
+     "code": "62",
+     "share": 0.0004,
+     "label": "Tongan alone"
+    },
+    {
+     "code": "3",
+     "share": 0.0003,
+     "label": "Apache alone"
+    },
+    {
+     "code": "17",
+     "share": 0.0003,
+     "label": "Navajo alone"
+    },
+    {
+     "code": "55",
+     "share": 0.0003,
+     "label": "Sri Lankan alone"
+    },
+    {
+     "code": "26",
+     "share": 0.0002,
+     "label": "Yaqui alone"
+    },
+    {
+     "code": "52",
+     "share": 0.0002,
+     "label": "Mongolian alone"
+    },
+    {
+     "code": "51",
+     "share": 0.0002,
+     "label": "Malaysian alone"
+    },
+    {
+     "code": "20",
+     "share": 0.0002,
+     "label": "Pueblo alone"
+    },
+    {
+     "code": "23",
+     "share": 0.0001,
+     "label": "Sioux alone"
+    },
+    {
+     "code": "9",
+     "share": 0.0001,
+     "label": "Choctaw alone"
+    },
+    {
+     "code": "24",
+     "share": 0.0001,
+     "label": "South American Indian alone"
+    },
+    {
+     "code": "4",
+     "share": 0.0001,
+     "label": "Blackfeet alone"
+    },
+    {
+     "code": "11",
+     "share": 0.0001,
+     "label": "Creek alone"
+    },
+    {
+     "code": "8",
+     "share": 0.0001,
+     "label": "Chippewa alone"
+    },
+    {
+     "code": "32",
+     "share": 0.0,
+     "label": "Inupiat alone"
+    },
+    {
+     "code": "64",
+     "share": 0.0,
+     "label": "Marshallese alone"
+    },
+    {
+     "code": "14",
+     "share": 0.0,
+     "label": "Iroquois alone"
+    },
+    {
+     "code": "25",
+     "share": 0.0,
+     "label": "Tohono O'Odham alone"
+    },
+    {
+     "code": "13",
+     "share": 0.0,
+     "label": "Hopi alone"
+    },
+    {
+     "code": "35",
+     "share": 0.0,
+     "label": "Other Alaska Native"
+    },
+    {
+     "code": "7",
+     "share": 0.0,
+     "label": "Chickasaw alone"
+    },
+    {
+     "code": "33",
+     "share": 0.0,
+     "label": "Yup'ik alone"
+    },
+    {
+     "code": "18",
+     "share": 0.0,
+     "label": "Pima alone"
+    },
+    {
+     "code": "34",
+     "share": 0.0,
+     "label": "Aleut alone"
+    },
+    {
+     "code": "19",
+     "share": 0.0,
+     "label": "Potawatomi alone"
+    },
+    {
+     "code": "40",
+     "share": 0.0,
+     "label": "Bhutanese alone"
+    }
+   ],
+   "missing_share": 0.0
+  },
+  "RAC3P": {
+   "type": "nominal",
+   "values": [
+    {
+     "code": "1",
+     "share": 0.4317,
+     "label": "White alone"
+    },
+    {
+     "code": "15",
+     "share": 0.1634,
+     "label": "Some Other Race alone"
+    },
+    {
+     "code": "29",
+     "share": 0.1109,
+     "label": "White; Some Other Race"
+    },
+    {
+     "code": "2",
+     "share": 0.0477,
+     "label": "Black or African American alone"
+    },
+    {
+     "code": "5",
+     "share": 0.0475,
+     "label": "Chinese alone"
+    },
+    {
+     "code": "6",
+     "share": 0.0401,
+     "label": "Filipino alone"
+    },
+    {
+     "code": "4",
+     "share": 0.0223,
+     "label": "Asian Indian alone"
+    },
+    {
+     "code": "9",
+     "share": 0.021,
+     "label": "Vietnamese alone"
+    },
+    {
+     "code": "10",
+     "share": 0.0194,
+     "label": "Other Asian alone"
+    },
+    {
+     "code": "3",
+     "share": 0.0156,
+     "label": "American Indian and Alaska Native alone"
+    },
+    {
+     "code": "8",
+     "share": 0.0143,
+     "label": "Korean alone"
+    },
+    {
+     "code": "17",
+     "share": 0.0098,
+     "label": "White; American Indian and Alaska Native"
+    },
+    {
+     "code": "7",
+     "share": 0.0083,
+     "label": "Japanese alone"
+    },
+    {
+     "code": "16",
+     "share": 0.005,
+     "label": "White; Black or African American"
+    },
+    {
+     "code": "64",
+     "share": 0.004,
+     "label": "White; American Indian and Alaska Native; Some Other Race"
+    },
+    {
+     "code": "20",
+     "share": 0.0034,
+     "label": "White; Filipino"
+    },
+    {
+     "code": "21",
+     "share": 0.0031,
+     "label": "White; Japanese"
+    },
+    {
+     "code": "24",
+     "share": 0.0026,
+     "label": "White; Other Asian"
+    },
+    {
+     "code": "41",
+     "share": 0.0025,
+     "label": "American Indian and Alaska Native; Some Other Race"
+    },
+    {
+     "code": "19",
+     "share": 0.002,
+     "label": "White; Chinese"
+    },
+    {
+     "code": "47",
+     "share": 0.0018,
+     "label": "Chinese; Vietnamese"
+    },
+    {
+     "code": "38",
+     "share": 0.0018,
+     "label": "Black or African American; Some Other Race"
+    },
+    {
+     "code": "14",
+     "share": 0.0016,
+     "label": "Other Pacific Islander alone"
+    },
+    {
+     "code": "30",
+     "share": 0.001,
+     "label": "Black or African American; American Indian and Alaska Native"
+    },
+    {
+     "code": "48",
+     "share": 0.001,
+     "label": "Chinese; Other Asian"
+    },
+    {
+     "code": "60",
+     "share": 0.001,
+     "label": "White; Black or African American; American Indian and Alaska Native"
+    },
+    {
+     "code": "22",
+     "share": 0.0009,
+     "label": "White; Korean"
+    },
+    {
+     "code": "62",
+     "share": 0.0007,
+     "label": "White; Black or African American; Some Other Race"
+    },
+    {
+     "code": "13",
+     "share": 0.0007,
+     "label": "Samoan alone"
+    },
+    {
+     "code": "44",
+     "share": 0.0007,
+     "label": "Chinese; Filipino"
+    },
+    {
+     "code": "23",
+     "share": 0.0006,
+     "label": "White; Vietnamese"
+    },
+    {
+     "code": "11",
+     "share": 0.0006,
+     "label": "Native Hawaiian alone"
+    },
+    {
+     "code": "18",
+     "share": 0.0005,
+     "label": "White; Asian Indian"
+    },
+    {
+     "code": "87",
+     "share": 0.0005,
+     "label": "White; Filipino; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    },
+    {
+     "code": "12",
+     "share": 0.0005,
+     "label": "Chamorro alone"
+    },
+    {
+     "code": "33",
+     "share": 0.0005,
+     "label": "Black or African American; Filipino"
+    },
+    {
+     "code": "100",
+     "share": 0.0005,
+     "label": "White; and/or Black or African American; and/or American Indian and Alaska Native; and/or Asian groups; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    },
+    {
+     "code": "95",
+     "share": 0.0004,
+     "label": "Chinese; and/or Asian groups; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    },
+    {
+     "code": "45",
+     "share": 0.0004,
+     "label": "Chinese; Japanese"
+    },
+    {
+     "code": "25",
+     "share": 0.0004,
+     "label": "White; Native Hawaiian"
+    },
+    {
+     "code": "82",
+     "share": 0.0004,
+     "label": "White; Black or African American; American Indian and Alaska Native; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    },
+    {
+     "code": "86",
+     "share": 0.0004,
+     "label": "White; Chinese; and/or Asian groups; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    },
+    {
+     "code": "53",
+     "share": 0.0004,
+     "label": "Filipino; Some Other Race"
+    },
+    {
+     "code": "88",
+     "share": 0.0004,
+     "label": "White; Japanese; and/or Asian groups; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    },
+    {
+     "code": "78",
+     "share": 0.0004,
+     "label": "White; Black or African American; Asian groups"
+    },
+    {
+     "code": "58",
+     "share": 0.0003,
+     "label": "Other Asian; Some Other Race"
+    },
+    {
+     "code": "52",
+     "share": 0.0003,
+     "label": "Filipino; Other Pacific Islander"
+    },
+    {
+     "code": "50",
+     "share": 0.0003,
+     "label": "Filipino; Japanese"
+    },
+    {
+     "code": "77",
+     "share": 0.0003,
+     "label": "Filipino; Asian groups"
+    },
+    {
+     "code": "57",
+     "share": 0.0003,
+     "label": "Other Asian; Other Pacific Islander"
+    },
+    {
+     "code": "59",
+     "share": 0.0003,
+     "label": "Other Pacific Islander; Some Other Race"
+    },
+    {
+     "code": "90",
+     "share": 0.0002,
+     "label": "Black or African American; American Indian and Alaska Native; and/or Asian groups; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    },
+    {
+     "code": "79",
+     "share": 0.0002,
+     "label": "White; American Indian and Alaska Native; Asian groups"
+    },
+    {
+     "code": "34",
+     "share": 0.0002,
+     "label": "Black or African American; Japanese"
+    },
+    {
+     "code": "92",
+     "share": 0.0002,
+     "label": "American Indian and Alaska Native; Asian groups; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    },
+    {
+     "code": "93",
+     "share": 0.0002,
+     "label": "Asian Indian; and/or White; and/or Asian groups; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    },
+    {
+     "code": "28",
+     "share": 0.0002,
+     "label": "White; Other Pacific Islander"
+    },
+    {
+     "code": "63",
+     "share": 0.0002,
+     "label": "White; American Indian and Alaska Native; Filipino"
+    },
+    {
+     "code": "65",
+     "share": 0.0002,
+     "label": "White; Chinese; Filipino"
+    },
+    {
+     "code": "97",
+     "share": 0.0002,
+     "label": "Japanese; and/or Asian groups; and/or Native Hawaiian and Other Pacific Islander groups; and/or Some Other Race"
+    }
+   ],
+   "missing_share": 0.0
+  }
+ },
+ "chosen_pipeline": "Baseline",
+ "test_metrics": {
+  "MAE": 30055.362848034474,
+  "RMSE": 67883.95403289972,
+  "R2": 0.47854624090524966,
+  "MedAE": 13301.841449154721,
+  "wMAE": 28630.424648564545,
+  "wR2": 0.4792158735519745
+ },
+ "interval_coverage": 0.8281532345500542,
+ "mean_interval_width": 80419.93961031205,
+ "sklearn_version": "1.6.1"
+}
